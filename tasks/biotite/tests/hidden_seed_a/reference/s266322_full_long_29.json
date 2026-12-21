@@ -1,0 +1,93 @@
+{
+  "done": {
+    "digest_s0": "34440897",
+    "digest_s1": "0cac1312",
+    "total_ops": 1664
+  },
+  "group": "full_long",
+  "intervals": [
+    {
+      "cycles": 746,
+      "digest_s0": "70ec2126",
+      "digest_s1": "46392d5f",
+      "index": 0
+    },
+    {
+      "cycles": 584,
+      "digest_s0": "0f202e87",
+      "digest_s1": "05ca3f58",
+      "index": 1
+    },
+    {
+      "cycles": 1054,
+      "digest_s0": "d11f7c58",
+      "digest_s1": "0056f90d",
+      "index": 2
+    },
+    {
+      "cycles": 1342,
+      "digest_s0": "d6fa2ae4",
+      "digest_s1": "16e9663e",
+      "index": 3
+    },
+    {
+      "cycles": 1817,
+      "digest_s0": "d461fad4",
+      "digest_s1": "cd4847cf",
+      "index": 4
+    },
+    {
+      "cycles": 2218,
+      "digest_s0": "c3edef3e",
+      "digest_s1": "5406c363",
+      "index": 5
+    },
+    {
+      "cycles": 1278,
+      "digest_s0": "69635b36",
+      "digest_s1": "5ae52d5a",
+      "index": 6
+    },
+    {
+      "cycles": 2927,
+      "digest_s0": "35445041",
+      "digest_s1": "9b60a7df",
+      "index": 7
+    },
+    {
+      "cycles": 3102,
+      "digest_s0": "225cd110",
+      "digest_s1": "fd04832b",
+      "index": 8
+    },
+    {
+      "cycles": 3231,
+      "digest_s0": "44089734",
+      "digest_s1": "120cac13",
+      "index": 9
+    },
+    {
+      "cycles": 1845,
+      "digest_s0": "44089734",
+      "digest_s1": "120cac13",
+      "index": 10
+    },
+    {
+      "cycles": 1499,
+      "digest_s0": "8112e688",
+      "digest_s1": "98906560",
+      "index": 11
+    },
+    {
+      "cycles": 1133,
+      "digest_s0": "34440897",
+      "digest_s1": "0cac1312",
+      "index": 12
+    }
+  ],
+  "mode": "normal",
+  "program": "s266322_full_long_29.spmv",
+  "program_sha256": "359a8f1156c75992a86c123a0e768f2612b6881ef51dca1fe5023f5541f9a927",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "e049c9d42f591b4534924ea8df252a59827c944aaecb90a51a185ccc377733eb"
+}

@@ -1,0 +1,17 @@
+{
+ "task": "ddr5-rfm-dualcore-rtl-probe-vp",
+ "model": "moonshotai/kimi-k3.1-pro",
+ "label": "kimi-k3.1-pro",
+ "trial": 3,
+ "harness": "codex",
+ "reasoning_effort": "xhigh",
+ "web_tools": "off",
+ "reward": 0.03333333333333333,
+ "rewards": {
+  "reward": 0.03333333333333333
+ },
+ "session_end": "agent ended its turn",
+ "started_at": "2026-12-20T09:32:22.951590Z",
+ "agent_minutes": 80.6,
+ "scoring": "verifier of the session"
+}

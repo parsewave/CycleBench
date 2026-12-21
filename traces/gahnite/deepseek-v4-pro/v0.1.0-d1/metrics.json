@@ -1,0 +1,17 @@
+{
+ "task": "mip-tex-filter-unit-probe-vp",
+ "model": "deepseek/deepseek-v4-pro-0813",
+ "label": "deepseek-v4-pro",
+ "trial": 1,
+ "harness": "codex",
+ "reasoning_effort": "xhigh",
+ "web_tools": "off",
+ "reward": 0.0,
+ "rewards": {
+  "reward": 0.0
+ },
+ "session_end": "AgentTimeoutError",
+ "started_at": "2026-12-19T07:24:03.243832Z",
+ "agent_minutes": 180.1,
+ "scoring": "verifier of the session"
+}

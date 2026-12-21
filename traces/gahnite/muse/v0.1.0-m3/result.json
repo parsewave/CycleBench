@@ -1,0 +1,121 @@
+{
+ "id": "25c2b5d5-f6fb-4eb3-b9a0-d0dfc60dc6f7",
+ "task_name": "mip-tex-filter-unit-probe-vp",
+ "trial_name": "mip-tex-filter-unit-probe-vp__yMFKhKf",
+ "trial_uri": "file:///runs/run/muser3-set3/muser3-set3/mip-tex-filter-unit-probe-vp__yMFKhKf",
+ "task_id": {
+  "path": "/runs/pkg/tasks/mip-tex-filter-unit-probe-vp"
+ },
+ "source": null,
+ "task_checksum": "64498c5f8fb63e21fef8fa5fa3a44c094f18efdf95b222d7936c22ed6e2bea1c",
+ "config": {
+  "task": {
+   "path": "/runs/pkg/tasks/mip-tex-filter-unit-probe-vp",
+   "git_url": null,
+   "git_commit_id": null,
+   "name": null,
+   "ref": null,
+   "overwrite": false,
+   "download_dir": null,
+   "source": null
+  },
+  "trial_name": "mip-tex-filter-unit-probe-vp__yMFKhKf",
+  "trials_dir": "/runs/run/muser3-set3/muser3-set3",
+  "install_only": false,
+  "timeout_multiplier": 1.0,
+  "agent_timeout_multiplier": null,
+  "verifier_timeout_multiplier": null,
+  "agent_setup_timeout_multiplier": 5.0,
+  "environment_build_timeout_multiplier": null,
+  "agent": {
+   "name": "codex",
+   "import_path": null,
+   "model_name": "muse",
+   "n_concurrent": null,
+   "concurrency_group": null,
+   "skills": [],
+   "override_timeout_sec": null,
+   "override_setup_timeout_sec": null,
+   "max_timeout_sec": null,
+   "resume_trajectory": false,
+   "load_trajectory": null,
+   "extra_allowed_hosts": [],
+   "kwargs": {
+    "version": "0.171.0",
+    "reasoning_effort": "xhigh",
+    "web_search": "disabled",
+    "config": "/runs/muse_provider.toml"
+   },
+   "mcp_servers": []
+  },
+  "environment": {
+   "type": "docker",
+   "import_path": null,
+   "force_build": false,
+   "delete": true,
+   "cpu_enforcement_policy": "auto",
+   "memory_enforcement_policy": "auto",
+   "override_cpus": null,
+   "override_memory_mb": null,
+   "override_storage_mb": null,
+   "override_gpus": null,
+   "override_tpu": null,
+   "mounts": null,
+   "extra_docker_compose": [],
+   "kwargs": {},
+   "extra_allowed_hosts": []
+  },
+  "verifier": {
+   "override_timeout_sec": null,
+   "max_timeout_sec": null,
+   "disable": false,
+   "rollout_kind": "genuine"
+  },
+  "artifacts": [],
+  "extra_instruction_paths": [],
+  "job_id": "064b3568-ad8a-41f8-b267-6379599a3d6f",
+  "usage_context": {},
+  "source_trial": null
+ },
+ "agent_info": {
+  "name": "codex",
+  "version": "0.171.0",
+  "model_info": {
+   "name": "muse",
+   "provider": "openai"
+  }
+ },
+ "agent_result": {
+  "n_input_tokens": 42813806,
+  "n_cache_tokens": 41516648,
+  "n_output_tokens": 419967,
+  "rollout_details": null,
+  "metadata": null
+ },
+ "verifier_result": {
+  "rewards": {
+   "reward": 0.008333333333333333
+  }
+ },
+ "verifier_environment_mode": "separate",
+ "exception_info": null,
+ "started_at": "2026-12-19T22:19:34.798682Z",
+ "finished_at": "2026-12-20T00:28:39.022681Z",
+ "environment_setup": {
+  "started_at": "2026-12-19T22:19:35.073675Z",
+  "finished_at": "2026-12-19T22:21:32.147501Z"
+ },
+ "agent_setup": {
+  "started_at": "2026-12-19T22:21:32.395292Z",
+  "finished_at": "2026-12-19T22:24:10.387801Z"
+ },
+ "agent_execution": {
+  "started_at": "2026-12-19T22:24:10.563456Z",
+  "finished_at": "2026-12-20T00:27:20.935772Z"
+ },
+ "verifier": {
+  "started_at": "2026-12-20T00:27:35.412714Z",
+  "finished_at": "2026-12-20T00:28:39.022662Z"
+ },
+ "step_results": null
+}

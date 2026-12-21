@@ -1,0 +1,1029 @@
+TEXMAP
+STREAM 0
+ADDI r2 r0 130
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next0
+next0: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 466
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 66
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next29
+next29: ADD r6 r7 r8
+MUL r10 r8 r9
+ADD r6 r10 r3
+ADDI r1 r0 664
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 41
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next56
+next56: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 74
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 60
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next84
+next84: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 11
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 65
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next113
+next113: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 1627
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 50
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next141
+next141: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 422
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 126
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next171
+next171: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 1135
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 134
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next201
+next201: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 701
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 121
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next230
+next230: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 694
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 85
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next259
+next259: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 815
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 89
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next288
+next288: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 939
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 131
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next317
+next317: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 1907
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 78
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next345
+next345: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 1735
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 60
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next374
+next374: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 127
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 106
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next402
+next402: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 661
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 69
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next430
+next430: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 1831
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 72
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next459
+next459: ADD r6 r7 r8
+MUL r10 r8 r9
+ADD r6 r10 r3
+ADDI r1 r0 85
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 60
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next486
+next486: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 1207
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+HALT
+STREAM 1
+ADDI r2 r0 130
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next0
+next0: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 467
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 66
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next29
+next29: ADD r6 r7 r8
+MUL r10 r8 r9
+ADD r6 r10 r3
+ADDI r1 r0 665
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 41
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next56
+next56: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 75
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 60
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next84
+next84: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 12
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 65
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next113
+next113: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 1628
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 50
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next141
+next141: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 423
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 126
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next171
+next171: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 1136
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 134
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next201
+next201: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 702
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 121
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next230
+next230: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 695
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 85
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next259
+next259: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 816
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 89
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next288
+next288: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 940
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 131
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next317
+next317: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 1908
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 78
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next345
+next345: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 1736
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 60
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next374
+next374: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 128
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 106
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next402
+next402: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 662
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 69
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next430
+next430: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 1832
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 72
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next459
+next459: ADD r6 r7 r8
+MUL r10 r8 r9
+ADD r6 r10 r3
+ADDI r1 r0 86
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+SUB r9 r2 r4
+SHLI r9 r9 3
+OR r7 r8 r9
+ADDI r2 r0 60
+ADDI r3 r0 24
+MUL r7 r2 r3
+ADD r7 r3 r2
+MUL r8 r7 r3
+XOR r11 r8 r2
+FENCE
+LODCALC r4 r2 r3
+LODCALC r5 r3 r2
+ADD r7 r5 r7
+MUL r6 r2 r11
+LODCALC r4 r2 r3
+ADD r5 r4 r6
+MUL r9 r5 r3
+FENCE
+JMP next486
+next486: ADD r6 r7 r8
+MUL r10 r8 r9
+OR r14 r14 r2
+OR r14 r14 r2
+ADD r6 r10 r3
+ADDI r1 r0 1208
+XOR r4 r1 r3
+ADD r8 r4 r1
+MUL r2 r1 r4
+ADD r6 r3 r7
+HALT

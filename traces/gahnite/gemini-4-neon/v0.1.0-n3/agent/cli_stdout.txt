@@ -1,0 +1,17 @@
+root agent idle; waiting for 1 background task(s) to finish
+I'm running a quick local parameter check across the prefetcher probes (`P11`, `P29`, `P30`, `P34`, `P35`) to pinpoint the exact `pf_probe_spacing_` and MSHR merge interaction — waiting for the short compile-and-check batch to finish.
+Running a local check of round-robin selection-bit updates (`fe_ingress_sel_`, `l1_stream_sel_`, `blend_stream_sel_`) across Probe 36 and the dual-stream probes — waiting for the batch to complete.
+Rebuilding with the contention-only round-robin toggle for front-end ingress and L1 demand arbitration and tracing the `L7` (`s1 idx=3`) contention window in Probe 36.
+Testing `rbus_.bank_ptr` update variants against Probe 36 (`L7` bank-return tiebreak at `C2245`) and the earlier dual-stream/walk probes — waiting for the short batch to finish.
+Testing the `C2236` (L1 demand contention) and `C2245` (RBUS contention) hypotheses on Probe 36 `L6..L15` — waiting for the short batch to finish.
+Testing 2-bit FHT confidence FSM variants against the prefetcher probes (`P20–P23`, `P29`, `P30`, `P34`, `P35`) and Probe 36 (`L9`, `L11`, `L12`) — waiting for the batch to finish.
+Sweeping `rbus_.bank_ptr` and `blend_stream_sel_` variants on Probe 36 now that `cap3` FHT and prefetch `RRPV=3` are in place — waiting for the batch to finish.
+Checking `C3230` and arbiter toggle variants against Probe 36 `L13..L18` — waiting for the short batch to finish.
+I am waiting for the variant sweep across all 46 saved probes to finish.
+Waiting for the remaining L1 arbitration variant checks across all 46 probes to complete.
+Waiting for the remaining L1 demand arbitration variants across all 47 probes to finish.
+Waiting for the exhaustive L1 arbitration sweep across all 48 probes to complete.
+I resolved the L1 demand arbitration behavior (pressure > coarse mip `>= 2` > MSHR merge > round-robin) in [sim_core.cpp](file:///app/vp/sim_core.cpp) and verified all 49/49 saved probes pass exact. Next, I am generating and probing full-scale Group 3, 4, 5, and Long-shaped workloads to test multi-pass filtering, translation, and memory stress.
+Waiting for the Probe 53 walker/bank trace to finish.
+Waiting for the bank/walk variant checks across Probes 1-53 to complete.
+Waiting for the remaining return-bus `bank_ptr` update variants across all 53 probes to complete.

@@ -1,0 +1,3 @@
+I've written the initial SystemC model in `/app/vp` (`isa.h`, `dram.{h,cpp}`, `cache.{h,cpp}`, `core.{h,cpp}`, and `device_vp.{h,cpp}`) and started the first build via `build.sh`. Waiting for the build to complete so we can compare it against all collected probe outputs.
+Applied the load-retirement, cache lookup timing, port blocking on in-flight reads, and DRAM open-row idle fixes. Rebuilding and running all 511 saved probes against the updated model.
+Fixed the signedness warning in `dram.cpp` and kicked off the rebuild and probe comparison. Waiting for completion.

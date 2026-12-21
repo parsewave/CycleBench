@@ -1,0 +1,27 @@
+{
+  "all_match": true,
+  "records": [
+    {
+      "equal": true,
+      "first_stdout_sha256": "be967b6576d2c8e8afbc9061d500efdbb8771802969183c8c6974739257cb009",
+      "processes": 2,
+      "program": "quiet_start_00.spmv",
+      "second_stdout_sha256": "be967b6576d2c8e8afbc9061d500efdbb8771802969183c8c6974739257cb009"
+    },
+    {
+      "equal": true,
+      "first_stdout_sha256": "f218c000015fb02a1f9cccc7d9afb8b7d1251aee9ce8809090675e738d7860e7",
+      "processes": 2,
+      "program": "normal_one_checkpoint.spmv",
+      "second_stdout_sha256": "f218c000015fb02a1f9cccc7d9afb8b7d1251aee9ce8809090675e738d7860e7"
+    },
+    {
+      "equal": true,
+      "first_stdout_sha256": "27446a5dc3c75dfc9646486dbeee01fd8ffbb627201c62f82ccdf953237c2d44",
+      "processes": 2,
+      "program": "normal_two_checkpoint.spmv",
+      "second_stdout_sha256": "27446a5dc3c75dfc9646486dbeee01fd8ffbb627201c62f82ccdf953237c2d44"
+    }
+  ],
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2"
+}

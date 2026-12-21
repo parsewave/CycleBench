@@ -1,0 +1,20 @@
+root agent idle; waiting for 1 background task(s) to finish
+Testing `v1` and `v2` across all 332 saved probes; waiting for the run to finish.
+Testing variants `a` and `b` across all valid saved probes; waiting for completion.
+Testing `c1` and `c2` variants across all 328 valid saved probes; waiting for results.
+`e1` already reached 325/328 passing (including `#211` and `#313..#332` except `#324`); waiting for `e2`–`e4` to finish.
+Running 6 hypotheses against `#135, #210, #211, #313, #316, #333..#336`; waiting for completion.
+Testing 4 directory busy/priority variants on the 18 targeted probes; waiting for results.
+`l1_port2` (2-tick L1 port occupancy for `SNOOP_DATA`) immediately fixed `#336`, `#338`, and `#339` (`228/345/297`, `227/345/297`, `226/345/297` exact); waiting for the remaining two diagnostic variants in `task-564`.
+Running `LRW_REG` arbitration variants in `task-568`; waiting for results.
+`v_age0` hit 333/335 passing (passing `#135`, `#211`, `#313..#333`, `#335..#339`, leaving only `#119` and a 1-tick diff on `c1, c2` of `#334`); waiting for the other two scrub variants in `task-580`.
+`m1_port_nodmshr` moved `#119` idx 3 from `557` to `564` (vs expected `563`); waiting for `m2`–`m4` in `task-598`.
+Testing 7 prefetcher hypotheses across `#119` and `#340`–`#346`; waiting for `task-610` to finish.
+`noport_d1` closed half of every `#340`–`#346`/`#119` gap; waiting for `noport_d2` and the remaining variants in `task-614`.
+Lowering the degree-2 threshold below 12 already fixed `#351` exactly; waiting for `task-626` to finish so we can inspect the exact threshold and diagnose `#353`.
+`bank_rowhit` passed all 364/364 saved probes (fixing `#358`); waiting for the other 3 refresh postponement variants in `task-648` to finish.
+Testing store-miss prefetcher training and SB urgent watermarks on `#374`, `#379`–`#382`; waiting for `task-663`.
+`wait_pmshr_line` fixed all 10/10 store-buffer probes (`#374`, `#379`–`#387`) to 0 error; waiting for `task-671` to finish.
+`evict_at_alloc` fixed `c2` in `#373` (`277 -> 271`) but broke `#66` and `#160`–`#169`; waiting for the remaining variants in `task-680` to finish.
+`rr_mshr_cursor` fixed `#388` and `#390` (confirming `c1` beat `c0` at `t=66`) while regressing `#285/#286/#324/#325`; waiting for `hit_before_mem` and `rev_mshr` in `task-695`.
+Testing `PutM` busy ticks, prefetch MSHR gating, and PAR-BS priority orderings in `task-706`; waiting for completion.

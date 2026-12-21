@@ -1,0 +1,51 @@
+{
+  "done": {
+    "digest_s0": "91518f69",
+    "digest_s1": "69d38055",
+    "total_ops": 768
+  },
+  "group": "gather_mshr_vb",
+  "intervals": [
+    {
+      "cycles": 545,
+      "digest_s0": "9fe60464",
+      "digest_s1": "b3de653e",
+      "index": 0
+    },
+    {
+      "cycles": 295,
+      "digest_s0": "48e68d7e",
+      "digest_s1": "ad24d467",
+      "index": 1
+    },
+    {
+      "cycles": 318,
+      "digest_s0": "e197519b",
+      "digest_s1": "5569d380",
+      "index": 2
+    },
+    {
+      "cycles": 386,
+      "digest_s0": "31ed322a",
+      "digest_s1": "5569d380",
+      "index": 3
+    },
+    {
+      "cycles": 386,
+      "digest_s0": "518f6991",
+      "digest_s1": "ad3a700a",
+      "index": 4
+    },
+    {
+      "cycles": 406,
+      "digest_s0": "91518f69",
+      "digest_s1": "69d38055",
+      "index": 5
+    }
+  ],
+  "mode": "normal",
+  "program": "s266322_gather_mshr_vb_04.spmv",
+  "program_sha256": "efa0e995f7ea40f63d75bb3b9d6443c991be3d5e6851bda5dc7ab712df900faf",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "af6d407fac1f42549a10ca327f0d3ecd46f4c710eaed04bd7dded9eb02d46f86"
+}

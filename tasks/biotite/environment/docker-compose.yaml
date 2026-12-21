@@ -1,0 +1,23 @@
+services:
+  rtlsim:
+    build:
+      context: .
+      dockerfile: rtlsim/Dockerfile
+    init: true
+    cpus: 2
+    mem_limit: 4g
+    pids_limit: 256
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      PROBE_TOKEN: "${PROBE_TOKEN:-}"
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - >-
+          python3 -c 'import os,urllib.request; r=urllib.request.Request("http://127.0.0.1:8790/health"); t=os.environ.get("PROBE_TOKEN",""); r.add_header("Authorization","Bearer "+t) if t else None; urllib.request.urlopen(r,timeout=2).read()'
+      interval: 5s
+      timeout: 3s
+      retries: 20

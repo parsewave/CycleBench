@@ -1,0 +1,4 @@
+root agent idle; waiting for 1 background task(s) to finish
+I have started a parameter sweep over walk recovery and directory return timing across the 151 saved probes and am waiting for the background task to finish.
+Running the diagnostic sweep on parent prefetch staging, prefetch fill cooldown, and FHT confidence across the 151 probes; waiting for results.
+Testing `PF_NO_HOL`, `ALU_WAW=4`, and `ANISO_M=1` across all 151 probes; waiting for results.

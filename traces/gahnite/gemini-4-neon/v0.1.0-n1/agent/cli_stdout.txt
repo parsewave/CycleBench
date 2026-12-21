@@ -1,0 +1,11 @@
+Waiting for the build and Probe 22 cycle range check to complete.
+Waiting for `check_all_results.py` on all 66 probes to finish.
+root agent idle; waiting for 1 background task(s) to finish
+I am running a local sweep of microarchitectural hypotheses across all 92 saved probes to check the remaining timing differences in probes 83–86 and 89 before designing any targeted probes.
+Running the 5 registered TLB/directory-insert timing variants against all 96 probes.
+Testing four block-emission orderings in `expand_pass` across all 99 saved probes.
+Running the `exp_pipe` capacity, arbiter-flip, and forced-order checks against all 99 saved probes.
+Testing multi-pass credit reservation variants across all 103 probes.
+Testing sensitivity of `P101`, `P89`, and `P100` to delaying `s1Q5`.
+Running `issue_spacing` sweeps across all 103 saved probes.
+Running the pipelined-expander / serial-splitter sweeps across all 111 saved probes.

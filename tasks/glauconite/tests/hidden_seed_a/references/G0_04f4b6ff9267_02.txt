@@ -1,0 +1,10 @@
+CKPT c=0 idx=0 dt=1493 digest=71e5ccb2
+CKPT c=0 idx=1 dt=1597 digest=91e34120
+CKPT c=0 idx=2 dt=1485 digest=51971d7e
+CKPT c=1 idx=0 dt=1697 digest=46dd8a67
+CKPT c=1 idx=1 dt=1634 digest=8a3286bc
+CKPT c=1 idx=2 dt=1528 digest=b842d092
+CKPT c=2 idx=0 dt=1577 digest=bfda18f6
+CKPT c=2 idx=1 dt=1671 digest=179e7f0c
+CKPT c=2 idx=2 dt=1591 digest=d4e930c3
+DONE c0=4575 c1=4859 c2=4839 mem_crc=c7798003

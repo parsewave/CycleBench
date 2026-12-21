@@ -1,0 +1,93 @@
+{
+  "done": {
+    "digest_s0": "857376f7",
+    "digest_s1": "78cbdf69",
+    "total_ops": 1664
+  },
+  "group": "full_long",
+  "intervals": [
+    {
+      "cycles": 655,
+      "digest_s0": "03c00b6e",
+      "digest_s1": "84d095ff",
+      "index": 0
+    },
+    {
+      "cycles": 534,
+      "digest_s0": "e60d0f10",
+      "digest_s1": "fc00b3b0",
+      "index": 1
+    },
+    {
+      "cycles": 830,
+      "digest_s0": "eeea681d",
+      "digest_s1": "0a2a9369",
+      "index": 2
+    },
+    {
+      "cycles": 1582,
+      "digest_s0": "b9cd5bd5",
+      "digest_s1": "97be57b8",
+      "index": 3
+    },
+    {
+      "cycles": 1738,
+      "digest_s0": "8970471a",
+      "digest_s1": "8f2550e4",
+      "index": 4
+    },
+    {
+      "cycles": 1646,
+      "digest_s0": "cc0d1186",
+      "digest_s1": "7dd387a1",
+      "index": 5
+    },
+    {
+      "cycles": 2140,
+      "digest_s0": "abf728bb",
+      "digest_s1": "0af26d6b",
+      "index": 6
+    },
+    {
+      "cycles": 2877,
+      "digest_s0": "57b406f1",
+      "digest_s1": "41c5b13d",
+      "index": 7
+    },
+    {
+      "cycles": 3105,
+      "digest_s0": "5cddbde1",
+      "digest_s1": "7ac4de87",
+      "index": 8
+    },
+    {
+      "cycles": 3105,
+      "digest_s0": "dbde15cd",
+      "digest_s1": "f7da5e32",
+      "index": 9
+    },
+    {
+      "cycles": 2392,
+      "digest_s0": "5cddbde1",
+      "digest_s1": "a5e32f7d",
+      "index": 10
+    },
+    {
+      "cycles": 1436,
+      "digest_s0": "0ae6edef",
+      "digest_s1": "bc65efb4",
+      "index": 11
+    },
+    {
+      "cycles": 987,
+      "digest_s0": "857376f7",
+      "digest_s1": "78cbdf69",
+      "index": 12
+    }
+  ],
+  "mode": "normal",
+  "program": "s266322_full_long_03.spmv",
+  "program_sha256": "ecac4849ff01247c16bc7c456d194331e6e71f69de421f3f591fcc5d7466face",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "a2b1739ed4ff00e16ac94dfd58b262731a51a73a563a8f8995efffb76dbd055c"
+}

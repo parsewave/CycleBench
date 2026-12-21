@@ -1,0 +1,22 @@
+{
+  "done": {
+    "digest_s0": "00000555",
+    "digest_s1": "00000924",
+    "total_ops": 128
+  },
+  "group": "evidence",
+  "intervals": [
+    {
+      "cycles": 69,
+      "digest_s0": "00000555",
+      "digest_s1": "00000924",
+      "index": 0
+    }
+  ],
+  "mode": "normal",
+  "program": "normal_one_checkpoint.spmv",
+  "program_sha256": "80ce873ebebaaad7469f70dfcb4d3b0840b7db657e5109c86d0dabfe5a859204",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "start_option": "normal",
+  "stdout_sha256": "f218c000015fb02a1f9cccc7d9afb8b7d1251aee9ce8809090675e738d7860e7"
+}

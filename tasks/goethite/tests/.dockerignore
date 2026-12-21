@@ -1,0 +1,10 @@
+*
+!score.py
+!test.sh
+!build.sh
+!harness
+!harness/main.cpp
+!device_vp
+!recordings.json
+!hidden_seed_a
+!hidden_seed_a/**

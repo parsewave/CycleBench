@@ -1,0 +1,1786 @@
+{
+ "build_error": null,
+ "checkpoint_share": 0.001160092807424594,
+ "groups": {
+  "G0": {
+   "checkpoint_share": 0.05555555555555555,
+   "exact": 2,
+   "failures": {},
+   "first_wrong": {
+    "actual": 1639,
+    "core": 0,
+    "digest_exact": true,
+    "index": 0,
+    "program": "G0_04f4b6ff9267_00.asm",
+    "wanted": "[removed: hidden reference value]"
+   },
+   "intervals": 36,
+   "median_error": 29.0,
+   "pass_share": 0.0,
+   "passed": 0,
+   "programs": 4,
+   "within_one": 4,
+   "within_one_share": 0.1111111111111111
+  },
+  "G1": {
+   "checkpoint_share": 0.0,
+   "exact": 0,
+   "failures": {},
+   "first_wrong": {
+    "actual": 1830,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "program": "G1_04f4b6ff9267_00.asm",
+    "wanted": "[removed: hidden reference value]"
+   },
+   "intervals": 72,
+   "median_error": 192.0,
+   "pass_share": 0.0,
+   "passed": 0,
+   "programs": 4,
+   "within_one": 0,
+   "within_one_share": 0.0
+  },
+  "G2": {
+   "checkpoint_share": 0.0,
+   "exact": 0,
+   "failures": {},
+   "first_wrong": {
+    "actual": 1568,
+    "core": 0,
+    "digest_exact": true,
+    "index": 0,
+    "program": "G2_04f4b6ff9267_00.asm",
+    "wanted": "[removed: hidden reference value]"
+   },
+   "intervals": 72,
+   "median_error": 563.5,
+   "pass_share": 0.0,
+   "passed": 0,
+   "programs": 4,
+   "within_one": 0,
+   "within_one_share": 0.0
+  },
+  "G3": {
+   "checkpoint_share": 0.0,
+   "exact": 0,
+   "failures": {},
+   "first_wrong": {
+    "actual": 1654,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "program": "G3_04f4b6ff9267_00.asm",
+    "wanted": "[removed: hidden reference value]"
+   },
+   "intervals": 72,
+   "median_error": 163.5,
+   "pass_share": 0.0,
+   "passed": 0,
+   "programs": 4,
+   "within_one": 0,
+   "within_one_share": 0.0
+  },
+  "G4": {
+   "checkpoint_share": 0.0,
+   "exact": 0,
+   "failures": {},
+   "first_wrong": {
+    "actual": 1729,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "program": "G4_04f4b6ff9267_00.asm",
+    "wanted": "[removed: hidden reference value]"
+   },
+   "intervals": 72,
+   "median_error": 179.0,
+   "pass_share": 0.0,
+   "passed": 0,
+   "programs": 4,
+   "within_one": 0,
+   "within_one_share": 0.0
+  },
+  "G5": {
+   "checkpoint_share": 0.0,
+   "exact": 0,
+   "failures": {},
+   "first_wrong": {
+    "actual": 802,
+    "core": 0,
+    "digest_exact": true,
+    "index": 0,
+    "program": "G5_04f4b6ff9267_00.asm",
+    "wanted": "[removed: hidden reference value]"
+   },
+   "intervals": 102,
+   "median_error": 803.0,
+   "pass_share": 0.0,
+   "passed": 0,
+   "programs": 4,
+   "within_one": 0,
+   "within_one_share": 0.0
+  },
+  "long": {
+   "checkpoint_share": 0.000462962962962963,
+   "exact": 1,
+   "failures": {},
+   "first_wrong": {
+    "actual": 836,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "program": "long_04f4b6ff9267_00.asm",
+    "wanted": "[removed: hidden reference value]"
+   },
+   "intervals": 2160,
+   "median_error": 482.0,
+   "pass_share": 0.0,
+   "passed": 0,
+   "programs": 60,
+   "within_one": 2,
+   "within_one_share": 0.000925925925925926
+  }
+ },
+ "handin": "/app/vp",
+ "handin_built": true,
+ "handin_ran": true,
+ "isolation": {
+  "build_uid": 60301,
+  "children_reaped": true,
+  "no_new_privileges": true,
+  "run_uid": 60302,
+  "status": "active",
+  "stdin": true,
+  "subreaper": true
+ },
+ "long_pass": 0,
+ "long_total": 60,
+ "overall": {
+  "checkpoint_share": 0.001160092807424594,
+  "exact": 3,
+  "failures": {},
+  "first_wrong": {
+   "actual": 1639,
+   "core": 0,
+   "digest_exact": true,
+   "index": 0,
+   "program": "G0_04f4b6ff9267_00.asm",
+   "wanted": "[removed: hidden reference value]"
+  },
+  "intervals": 2586,
+  "median_error": 459.5,
+  "pass_share": 0.0,
+  "passed": 0,
+  "programs": 84,
+  "within_one": 6,
+  "within_one_share": 0.002320185614849188
+ },
+ "program_set": "hidden_seed_a",
+ "programs_run": 84,
+ "recordings": {
+  "manifest_sha256": "2557219f04cce13575181d9f21433175624939246288a26eb5f46f05af337681",
+  "recording_sha256": "f647413c78ace818c1e32a31c7259715787305314ff203a30a41b09336c48f47",
+  "simulator_sha256": "2a2e106aab62c08aaa2aa8297bc067287a9deb838f6f91ed59c2d5e1dd34fb44"
+ },
+ "results": [
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1639,
+    "core": 0,
+    "digest_exact": true,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G0",
+   "intervals": 6,
+   "median_error": 22.5,
+   "memory_exact": true,
+   "passed": false,
+   "program": "G0_04f4b6ff9267_00.asm",
+   "stdout_sha256": "d1fb3d397b22c6640fee52c89526349e3120b94ac72d68b9aca6eb0732260c0c",
+   "within_one": 1
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1616,
+    "core": 0,
+    "digest_exact": true,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G0",
+   "intervals": 9,
+   "median_error": 14,
+   "memory_exact": true,
+   "passed": false,
+   "program": "G0_04f4b6ff9267_01.asm",
+   "stdout_sha256": "42d0c0ff7dc92a8d2ce7a7b0de6a25a8872a92caa9e5a0697efb40a0e816bad8",
+   "within_one": 1
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1615,
+    "core": 0,
+    "digest_exact": true,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G0",
+   "intervals": 9,
+   "median_error": 24,
+   "memory_exact": true,
+   "passed": false,
+   "program": "G0_04f4b6ff9267_02.asm",
+   "stdout_sha256": "9c37a2708586b9034e9b2188e8553fedad111a9c2d7d87ce20a5d7e999d6196d",
+   "within_one": 0
+  },
+  {
+   "exact": 2,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1593,
+    "core": 0,
+    "digest_exact": true,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G0",
+   "intervals": 12,
+   "median_error": 33.5,
+   "memory_exact": true,
+   "passed": false,
+   "program": "G0_04f4b6ff9267_03.asm",
+   "stdout_sha256": "561edeba07b7cbe08c68cb361af93130d72827b27d03b1574314b99ca3461a06",
+   "within_one": 2
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1830,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G1",
+   "intervals": 12,
+   "median_error": 562.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G1_04f4b6ff9267_00.asm",
+   "stdout_sha256": "de81b4eb7d11b168ca78311510d045a1e3e703ce15bdd387009c6bf22a67cf99",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1830,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G1",
+   "intervals": 18,
+   "median_error": 183.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G1_04f4b6ff9267_01.asm",
+   "stdout_sha256": "8ad4edd1103f0a08c2e5ed4bd2d3fe6efbc3ff0c5f776b77947b6ed44b407e72",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1830,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G1",
+   "intervals": 18,
+   "median_error": 183.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G1_04f4b6ff9267_02.asm",
+   "stdout_sha256": "e5c92f031f4d16b3689e6fb24215aa2c23c9e64f0bd114ebc29d84713c80485d",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1830,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G1",
+   "intervals": 24,
+   "median_error": 220.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G1_04f4b6ff9267_03.asm",
+   "stdout_sha256": "36da5f98db7f4a557b8465357ca78ca1ca07c00fe7f5c4cc424e53924ca48806",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1568,
+    "core": 0,
+    "digest_exact": true,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G2",
+   "intervals": 12,
+   "median_error": 506.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G2_04f4b6ff9267_00.asm",
+   "stdout_sha256": "cf6309904c13c527c4f5275c1e6fc60766beae112756aa2217d90f06545244b1",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1563,
+    "core": 0,
+    "digest_exact": true,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G2",
+   "intervals": 18,
+   "median_error": 587.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G2_04f4b6ff9267_01.asm",
+   "stdout_sha256": "a9dccc15e1d2a91be5bd392a1d6f4f07c1913bef9a5ca8770c97c6e7b13f6d2f",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1640,
+    "core": 0,
+    "digest_exact": true,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G2",
+   "intervals": 18,
+   "median_error": 349.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G2_04f4b6ff9267_02.asm",
+   "stdout_sha256": "3e8b65e8eb0ba1a2f92ddae9de58f09c0ad94f618287ca6b2e9044cd360fea33",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1566,
+    "core": 0,
+    "digest_exact": true,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G2",
+   "intervals": 24,
+   "median_error": 717.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G2_04f4b6ff9267_03.asm",
+   "stdout_sha256": "726de5fb7a774c1a25c537798df11d32243a10da591888eac4079b0af7a38295",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1654,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G3",
+   "intervals": 12,
+   "median_error": 112.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G3_04f4b6ff9267_00.asm",
+   "stdout_sha256": "92ecb15a8b835f9d9ea3c0b55ba1710db742d0515ab5e7fad62bed0f26c22291",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1510,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G3",
+   "intervals": 18,
+   "median_error": 160.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G3_04f4b6ff9267_01.asm",
+   "stdout_sha256": "80938dc490bbeac3359ab6c9caad159e804024fda277bc7b96bc3df4a885b234",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1691,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G3",
+   "intervals": 18,
+   "median_error": 176.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G3_04f4b6ff9267_02.asm",
+   "stdout_sha256": "d63ee3cf1b2d6b58aaa5aebf35b019ef8f874474014f9cdd5c1c9abb0fc121c0",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1476,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G3",
+   "intervals": 24,
+   "median_error": 180.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G3_04f4b6ff9267_03.asm",
+   "stdout_sha256": "3fe662cb5d3c65fef9f8e70cedee5f72839b3af1cf290caab6eb254af840a64e",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1729,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G4",
+   "intervals": 12,
+   "median_error": 149.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G4_04f4b6ff9267_00.asm",
+   "stdout_sha256": "4071865465a2963b7f010aefd33149fcd72aacd71f28dcaf1fe51d54eb7e7926",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1678,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G4",
+   "intervals": 18,
+   "median_error": 139.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G4_04f4b6ff9267_01.asm",
+   "stdout_sha256": "a6b1ffc59ee08959f0c530ce0a1a1529645a5c20c231641547fcb45a97b8a59c",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1635,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G4",
+   "intervals": 18,
+   "median_error": 246.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G4_04f4b6ff9267_02.asm",
+   "stdout_sha256": "1b2e2df10975fe8bc48ea00392ef37777eabdf2b543fc2ea2330f6d292f304eb",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 1688,
+    "core": 0,
+    "digest_exact": true,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G4",
+   "intervals": 24,
+   "median_error": 173.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G4_04f4b6ff9267_03.asm",
+   "stdout_sha256": "aa1574528866844b89a94409792e483589ae97fc2a57fee2a22a0ab04c37a21d",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 802,
+    "core": 0,
+    "digest_exact": true,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G5",
+   "intervals": 18,
+   "median_error": 667.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G5_04f4b6ff9267_00.asm",
+   "stdout_sha256": "b1b54ebfdd921ff2141fb266410c1851bcdbfb55c0cb3c18741c26486fe535ab",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 798,
+    "core": 0,
+    "digest_exact": true,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G5",
+   "intervals": 24,
+   "median_error": 898.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G5_04f4b6ff9267_01.asm",
+   "stdout_sha256": "2cfa98cb5986f50ed8f2824aebb6c872606f7c4b255d660af97ef21f0bf18bd2",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 808,
+    "core": 0,
+    "digest_exact": true,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G5",
+   "intervals": 24,
+   "median_error": 771.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G5_04f4b6ff9267_02.asm",
+   "stdout_sha256": "77d372d4b29703a7bf59a645e572524cb7c6cb00771a5c60c33c987d17ea7918",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 798,
+    "core": 0,
+    "digest_exact": true,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "G5",
+   "intervals": 36,
+   "median_error": 926.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "G5_04f4b6ff9267_03.asm",
+   "stdout_sha256": "39efc08cea90047f353b0d00c56c978e3821d4cd858599ce32c0c201b3789098",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 836,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 24,
+   "median_error": 394.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_00.asm",
+   "stdout_sha256": "9f5af55a886ce10255955a2209aff4fcbf4a04e71306b3fbe24726a13840472b",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 865,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 30,
+   "median_error": 343.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_01.asm",
+   "stdout_sha256": "f4ac8f1126e09c442ca6c229f8434f7d14a81fc75633b9a262a8dc2ef716e7ff",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 685,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 36,
+   "median_error": 526.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_02.asm",
+   "stdout_sha256": "e05378e51a5a02454f648696ee1c514c16d3a233b42094c1fbc9bd67557e649a",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 865,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 42,
+   "median_error": 422.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_03.asm",
+   "stdout_sha256": "fd175eccb41087ba5762de5e62453cefe2f69bf0fe4e3671e8ebc22bd5bdaf7a",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 865,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 48,
+   "median_error": 543.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_04.asm",
+   "stdout_sha256": "7fa4ebf7b03dca67b500f8597d4819a52f4feae50a973a01444b274deecb8f82",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 745,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 24,
+   "median_error": 585.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_05.asm",
+   "stdout_sha256": "e17fab12224ecfc56ad8697dedf44dd44720c9408d72d90a46da3d19c642f553",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 836,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 30,
+   "median_error": 412.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_06.asm",
+   "stdout_sha256": "06b90093938679908361d725139f2cdddb0397eeda60144bb3fdf91eba3723c0",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 822,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 36,
+   "median_error": 536.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_07.asm",
+   "stdout_sha256": "ebaff7c1ed004f97740316f41f4fd9fc79916b1b0d1594c896d8ed0b4bafc55b",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 683,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 42,
+   "median_error": 623.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_08.asm",
+   "stdout_sha256": "00302a511ca176a147d0d201ed29e2a2e9a596dd91fb2d94932ffe3931ad4da3",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 792,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 48,
+   "median_error": 534.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_09.asm",
+   "stdout_sha256": "2f415206621d4a8e1c0fff26060844dc87ad5b1d2bfdc644f773a111ca531d78",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 806,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 24,
+   "median_error": 382.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_10.asm",
+   "stdout_sha256": "826c87f91e4c828a2d7441b1d86f16b47ff5b68413187d4c409f4541098a97fc",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 744,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 30,
+   "median_error": 533.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_11.asm",
+   "stdout_sha256": "6aab96b7a3017af8b16763158aa2e01599922e6da16f4e8c9b90bee331c2a0d1",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 836,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 36,
+   "median_error": 512.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_12.asm",
+   "stdout_sha256": "5f3ce1207058362cad0709fdfe6b9824866c05ed3bba2b8e003053282c7b1735",
+   "within_one": 0
+  },
+  {
+   "exact": 1,
+   "failure": null,
+   "first_wrong": {
+    "actual": 822,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 42,
+   "median_error": 426.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_13.asm",
+   "stdout_sha256": "1ba19e4126c885955e6a32d41bac59de92bc6e7081f80dc5873f4d8df832de05",
+   "within_one": 1
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 685,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 48,
+   "median_error": 551.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_14.asm",
+   "stdout_sha256": "c24ef7e6a587f11d4f1c403c9265ef7156d478b7fed6660de7d09c175a229244",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 792,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 24,
+   "median_error": 478.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_15.asm",
+   "stdout_sha256": "49d822dbc317c0c34efcad42a93c1b14bcb80ba0e6d8e6c340392bdbf04d796a",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 822,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 30,
+   "median_error": 345.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_16.asm",
+   "stdout_sha256": "7d8dbced2fa595d1d09ae0bc098faad52c5795bcdc55218bdfafd6d227b0ce51",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 745,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 36,
+   "median_error": 553.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_17.asm",
+   "stdout_sha256": "908927936d9c0ebd673399263c2265fd4abe0c010f8eb8dea96e62550717aada",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 895,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 42,
+   "median_error": 474.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_18.asm",
+   "stdout_sha256": "76f4e318a4e20948057b6cb8a366e763a88a51c5dc97d1ecafe3e8904a8976c3",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 821,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 48,
+   "median_error": 612.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_19.asm",
+   "stdout_sha256": "547de37bb8bb40f1a5fda133ff8aa1ba95cdc0a5a075789344d46cc764db0814",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 656,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 24,
+   "median_error": 521.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_20.asm",
+   "stdout_sha256": "568882f91cf9cb5a90f8100d5eb49b4eaddffa13bfa420bc8807fd109eb5c0ec",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 880,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 30,
+   "median_error": 498.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_21.asm",
+   "stdout_sha256": "966c0dbce9db2020e57c32cc5dd9edb20e10bf2c3e87332dd08410424f5ee050",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 850,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 36,
+   "median_error": 474.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_22.asm",
+   "stdout_sha256": "5e8b8085a2d9e88a09c6d65a555b553a92902d686a654dbbdcc414439be23f9d",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 683,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 42,
+   "median_error": 455.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_23.asm",
+   "stdout_sha256": "4051d090c50d63d66ebbee4ff958538c2ef04b8a9a17e6b621a742b21d6ebfe2",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 822,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 48,
+   "median_error": 602.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_24.asm",
+   "stdout_sha256": "7ac11b958dcef5831dd8f1d432032bbdc9ce66b5f8ac57d725755eb8c99b2e61",
+   "within_one": 1
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 793,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 24,
+   "median_error": 409.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_25.asm",
+   "stdout_sha256": "e956b06481ae8438a08633eba55b75fb4c4bfac5fea445dc8c24d1ff637da5c6",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 686,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 30,
+   "median_error": 527.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_26.asm",
+   "stdout_sha256": "4419dbba91d14236222ee1e30283967c85c94b27ee4c6f02c6b8364393a750db",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 851,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 36,
+   "median_error": 451.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_27.asm",
+   "stdout_sha256": "218284bbf7d0d790f617eb13a4617305e0262542570a20e3f5f827a41918b3ff",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 821,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 42,
+   "median_error": 506.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_28.asm",
+   "stdout_sha256": "23247b80471cbf5f5c199f78bb1b7545158507187f2bc60ee11c90b88bbaeba8",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 745,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 48,
+   "median_error": 526.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_29.asm",
+   "stdout_sha256": "6fb8de30a27a24c9ecc582664d755f9d3bb612077b997c7e6c3ab90a646bd1fc",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 792,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 24,
+   "median_error": 489.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_30.asm",
+   "stdout_sha256": "ec53005c5f22ef0d0fa46cba95c3b08ec4e694f23eff792b24f6308a371931bb",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 792,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 30,
+   "median_error": 391.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_31.asm",
+   "stdout_sha256": "aed303dfa1e0e75fab66530d0bf54dd47dc54ebf1573ceb3ad5ababfe1c54718",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 745,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 36,
+   "median_error": 715.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_32.asm",
+   "stdout_sha256": "56e4091207968ab458d528a2dd5107f20298aaa0603739d1f93cae5135664c44",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 836,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 42,
+   "median_error": 569.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_33.asm",
+   "stdout_sha256": "6e8faeb4184dc69c51d58c1c4931da1e7f06dd692b19bccbe3000c669e76badd",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 822,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 48,
+   "median_error": 538.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_34.asm",
+   "stdout_sha256": "5448c12ffc99ffe04151c3515beac69d323a1ca0b40a4c55e48c76b6e3a06700",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 660,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 24,
+   "median_error": 426.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_35.asm",
+   "stdout_sha256": "fa3677d4b643d100b95c990cbe20e9ff42d07fa32e31df2e3ef1a4f2a9ceb66f",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 836,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 30,
+   "median_error": 320.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_36.asm",
+   "stdout_sha256": "951dc58eaf9c38cbdecbbdb15e75c33c83a49c214e627440c2a9fbd8d4fbc990",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 822,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 36,
+   "median_error": 506.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_37.asm",
+   "stdout_sha256": "1db2d7a9cd6913708bd147b8c2eba8b6acaffcf5b0041b0f609dc2587191ce6b",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 715,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 42,
+   "median_error": 656.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_38.asm",
+   "stdout_sha256": "6d49252ca886cddd394f8bdaee46683f32c3c4c3fbf71c09a1e7afbdbf35095a",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 894,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 48,
+   "median_error": 502.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_39.asm",
+   "stdout_sha256": "ed0de851ce69dc58448acfa1f175f180f4edf40fbbac8854a095375938fd617d",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 792,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 24,
+   "median_error": 494.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_40.asm",
+   "stdout_sha256": "51d873d52bd68d15c7da6fbc5938d6c19c94e869fbebdc825544d0d1252934c4",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 714,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 30,
+   "median_error": 339.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_41.asm",
+   "stdout_sha256": "231f2fd0f5214bcec7b56ee4477df29003ac73bd56cfca930089e142f9140981",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 851,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 36,
+   "median_error": 408.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_42.asm",
+   "stdout_sha256": "2729cbf65ce85d9465d8791ae3e71cec3e9a75013bdb021dbd1b6cb0cbd70cdf",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 881,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 42,
+   "median_error": 494.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_43.asm",
+   "stdout_sha256": "5a308feb6caa41cc9b1011e868877f320b6d29f32b7b62ae706ad969793bc99b",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 656,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 48,
+   "median_error": 472.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_44.asm",
+   "stdout_sha256": "6037540fe6825cb25c2b5610150c4f08a599ff666af661980011521de7c5fd63",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 894,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 24,
+   "median_error": 436.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_45.asm",
+   "stdout_sha256": "31e0037b84959b7376f0abf7a0ba09e11c5008d5d168ca186508c61dedb517eb",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 806,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 30,
+   "median_error": 423.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_46.asm",
+   "stdout_sha256": "ca6ffdd08db4fba66d854cdc5cc9104f649051a3504639d0eb97aec468c35e5e",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 715,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 36,
+   "median_error": 415.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_47.asm",
+   "stdout_sha256": "6464a5f8a6a3dcbe40eb02a8813c5398645ad7423f74e7b7c6ba4ac2c0cfb76f",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 806,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 42,
+   "median_error": 495.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_48.asm",
+   "stdout_sha256": "d6e3ae1661028c2ba364e97cbd0736a495a1afab5292a154e41d97f044b2d294",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 865,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 48,
+   "median_error": 554.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_49.asm",
+   "stdout_sha256": "4abdb7939a2f39e5f661547efac589ab9d383571ae87f86247c21e1e858ceef8",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 656,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 24,
+   "median_error": 360.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_50.asm",
+   "stdout_sha256": "76ecd0ae94b39b318d17bd308e74447cb843e24dfc92cdf7c659f9fa4065fc67",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 865,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 30,
+   "median_error": 437.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_51.asm",
+   "stdout_sha256": "c5c6cc12fb477fcade7fee3030716c2532e183b44e6676481a5634d074c6e772",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 880,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 36,
+   "median_error": 531.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_52.asm",
+   "stdout_sha256": "fdbbf5fd674fe202c23c8f292b662ea0faaccbdcf26ddd8abe59673cb27d67d0",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 686,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 42,
+   "median_error": 538.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_53.asm",
+   "stdout_sha256": "38cdc4efb41b8757a9b2d3706bb127bb73152b70083093a6cf30658f8fe01a52",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 865,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 48,
+   "median_error": 473.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_54.asm",
+   "stdout_sha256": "470a86eda19dac22513ce9ac7b92d293a5e8c95ce0a80c7015db041f32c4619c",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 880,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 24,
+   "median_error": 363.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_55.asm",
+   "stdout_sha256": "7ac81c506a5f6509eb1d7583a41564a0c77b8d258e312b9274a7803e17e34866",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 745,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 30,
+   "median_error": 359.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_56.asm",
+   "stdout_sha256": "3095aa3fd6ee574378414cffcd2e6b0557ec962af1fe3fbabd6b3a548727c932",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 836,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 36,
+   "median_error": 437.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_57.asm",
+   "stdout_sha256": "208359c2fa3dd9377cfec504405a363e8fd7aee7aadbec426fa3634c2e04715b",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 880,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 42,
+   "median_error": 646.5,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_58.asm",
+   "stdout_sha256": "14c4e0367c3710737be08788e80222e073aed230291b5038a7cdda4a4e9d2103",
+   "within_one": 0
+  },
+  {
+   "exact": 0,
+   "failure": null,
+   "first_wrong": {
+    "actual": 713,
+    "core": 0,
+    "digest_exact": false,
+    "index": 0,
+    "wanted": "[removed: hidden reference value]"
+   },
+   "group": "long",
+   "intervals": 48,
+   "median_error": 593.0,
+   "memory_exact": false,
+   "passed": false,
+   "program": "long_04f4b6ff9267_59.asm",
+   "stdout_sha256": "816fc7803b1612c9efd19940d2388a60359877328c6bab84c2b4b53eed45b76e",
+   "within_one": 0
+  }
+ ],
+ "reward": 0.0
+}

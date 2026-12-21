@@ -1,0 +1,32 @@
+I've updated the compressed-stream decoder to check whole-packet segment straddling on `SBM4` packets and am waiting for the non-`GATHER` regression run to finish.
+root agent idle; waiting for 1 background task(s) to finish
+I'm running a quick sweep over candidate compressed-stream refill triggers against the Batch 16–20 bypass and cache probes and waiting for the results.
+Running the single-compile sweep of COMP refill trigger rules and waiting for the results.
+Building and running the full non-`GATHER` regression with the `< 224` bit refill threshold and pending-read drain fix.
+I've implemented `GATHER` (2-entry index ROB, 2-tap inspection, 4-entry coalescing table with 8-tap merge cap, 16-entry assembly FIFO, and gather-origin RRPV=3) and am running the full regression across all saved probes.
+I'm rebuilding the model with the `act -> idx -> wt` read-port arbitration ring order and running the 534-probe regression suite; I'll review the results as soon as the build and test complete.
+Running a quick local sweep over candidate COMP refill trigger conditions against the 49 discriminating probes. I'll review the results as soon as it finishes.
+Rebuilding and testing the full regression suite after fixing ready/valid hold on the tile read port so an asserted request is never dropped before acceptance. I'll inspect the results once it finishes.
+Testing SBM4 whole-packet bit consumption on the header cycle across all 567 probes. I'll review the result as soon as it finishes.
+Rebuilding `/app/vp` and running the 567-probe regression suite with the SBM4 whole-packet bit consumption fix. I'll check the remaining failures once it finishes.
+Running a fast sweep of read-port arbitration and COMP refill hypotheses across the 33 discriminating probes. I'll review the results once the sweep completes.
+Testing the candidate `comp_bit_pos` refill thresholds across the 29 discriminating probes; I'll review the results once the run finishes.
+Testing the 2-level read-port arbiter variants across all 620 probes; I'll review the results once the run finishes.
+Testing sticky ready/valid hold on the COMP weight request channel (`comp_wt_req_valid`) across all 620 probes; I'll review the results as soon as it finishes.
+Re-running the clean sticky `comp_wt_req_valid` regression across all 627 probes with matching header copies; I'll review the results right when it completes.
+Testing all four combinations of sticky `comp_wt_req_valid`, `comp_dec_q` backpressure, and the loop-buffer capture commit fix across all 627 probes. I'll review the results as soon as it finishes.
+Testing the loop-buffer capture commit stall and SBM4/PAL_RELOAD queue gating across all 627 probes; I'll review the full results once `task-376` finishes.
+`defer_wt` just hit **627/627 (0 fails)** across the entire saved probe suite! Waiting a few seconds for `defer_both` to finish so I can check both variants and commit the clean fix into `/app/vp`.
+Committed the Layer 4C fixes into [model.h](file:///app/vp/model.h) and [model.cpp](file:///app/vp/model.cpp) and launched a clean `./build.sh` plus full 627-probe regression test. I'll review the results once the run finishes.
+Testing cache replacement and aging variants on the cache suite and the two failing Layer 4 stress probes; I'll review the results once the sweep finishes.
+Finishing the cache owner, gather-hit, and sticky-shared replacement checks; I'll review the results once `task-407` completes.
+Testing cache-bank and backing-SRAM arbitration update variants against probes 300–638; I'll review the results once `task-420` finishes.
+Waiting for the cache hypothesis sweep across all saved probes to finish.
+Waiting for the `gather_origin` sweep across all saved probes to complete.
+Waiting for the remaining gather-replacement hypothesis variants to complete.
+Waiting for the remaining cache-variant checks on `probe-00000629` to complete.
+Waiting for the COMP refill threshold and gating sweep across probes 515–678 to finish.
+Waiting for the COMP refill request sweep across all 688 saved probes to finish.
+Waiting for the `xfer_before_dec` variant check to finish.
+Waiting for the remaining GATHER coalescing table variants to finish.
+Waiting for the remaining read-port and GATHER inspection variants to finish.

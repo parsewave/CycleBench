@@ -1,0 +1,13 @@
+CKPT c=0 idx=0 dt=2487 digest=85e68418
+CKPT c=0 idx=1 dt=2238 digest=ca948e2f
+CKPT c=0 idx=2 dt=2071 digest=831e9a55
+CKPT c=0 idx=3 dt=1285 digest=f9d722a2
+CKPT c=1 idx=0 dt=2516 digest=c67baf20
+CKPT c=1 idx=1 dt=1892 digest=bf1c07f1
+CKPT c=1 idx=2 dt=1500 digest=f4f71e4f
+CKPT c=1 idx=3 dt=1576 digest=7bc08ff7
+CKPT c=2 idx=0 dt=2428 digest=5b8e8b6e
+CKPT c=2 idx=1 dt=2337 digest=684552c9
+CKPT c=2 idx=2 dt=2045 digest=cb6f4f93
+CKPT c=2 idx=3 dt=1419 digest=105c8a82
+DONE c0=8081 c1=7484 c2=8229 mem_crc=ba0e5552

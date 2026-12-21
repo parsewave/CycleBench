@@ -1,0 +1,93 @@
+{
+  "done": {
+    "digest_s0": "93d87776",
+    "digest_s1": "b5be3778",
+    "total_ops": 1664
+  },
+  "group": "full_long",
+  "intervals": [
+    {
+      "cycles": 673,
+      "digest_s0": "a2e91b87",
+      "digest_s1": "c5ed67d9",
+      "index": 0
+    },
+    {
+      "cycles": 506,
+      "digest_s0": "38ebcf4b",
+      "digest_s1": "1a560ad7",
+      "index": 1
+    },
+    {
+      "cycles": 837,
+      "digest_s0": "83d1118e",
+      "digest_s1": "f21b12f7",
+      "index": 2
+    },
+    {
+      "cycles": 1433,
+      "digest_s0": "17fdfe61",
+      "digest_s1": "3756d703",
+      "index": 3
+    },
+    {
+      "cycles": 1665,
+      "digest_s0": "e8a11559",
+      "digest_s1": "1aa604d3",
+      "index": 4
+    },
+    {
+      "cycles": 1748,
+      "digest_s0": "32599423",
+      "digest_s1": "d9f7e586",
+      "index": 5
+    },
+    {
+      "cycles": 1913,
+      "digest_s0": "a933d24d",
+      "digest_s1": "dad350a2",
+      "index": 6
+    },
+    {
+      "cycles": 2876,
+      "digest_s0": "afc7efc0",
+      "digest_s1": "ca990340",
+      "index": 7
+    },
+    {
+      "cycles": 3309,
+      "digest_s0": "77693d87",
+      "digest_s1": "eb778b5b",
+      "index": 8
+    },
+    {
+      "cycles": 3080,
+      "digest_s0": "7b0eeed2",
+      "digest_s1": "c5adf1bb",
+      "index": 9
+    },
+    {
+      "cycles": 2119,
+      "digest_s0": "7b0eeed2",
+      "digest_s1": "c5adf1bb",
+      "index": 10
+    },
+    {
+      "cycles": 1330,
+      "digest_s0": "93d87776",
+      "digest_s1": "b5be3778",
+      "index": 11
+    },
+    {
+      "cycles": 1159,
+      "digest_s0": "93d87776",
+      "digest_s1": "b5be3778",
+      "index": 12
+    }
+  ],
+  "mode": "normal",
+  "program": "s519216_full_long_03.spmv",
+  "program_sha256": "567d1dd9048e32d9a3b47e631796bf824528d07cbf591872afad70b60ce00a13",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "acb3eede7f33aae8dcbd19c380262baac45f97a9fb2a93ef88bcabea54513a52"
+}

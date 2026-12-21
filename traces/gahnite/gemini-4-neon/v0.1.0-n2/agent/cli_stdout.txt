@@ -1,0 +1,6 @@
+I've finished implementing the full shared texture, translation, prefetcher, L1 cache, MSHR, SRAM bank, and split return bus pipeline in [tex_system.h](file:///app/vp/tex_system.h) and wired it into [device_vp.cpp](file:///app/vp/device_vp.cpp). Waiting for the build and validation run against all 41 saved RTL probes to finish.
+Rebuilding after fixing the return-skid bypass and recirculation timer off-by-one, and re-running validation across all 41 saved probes.
+Rebuilding after separating L1 fill install and fill fanout into distinct cycles, then checking all 41 saved probes.
+Rebuilding after fixing the return-bus turnaround, SRAM bank recovery, DirCache miss cycle, MSHR free edge, stream round-robin, and vector lane-ready stall, then re-checking all 41 saved probes.
+Rebuilding after fixing the `QMAD` lane-ready check, blend stream pressure priority, and L1 fanout exclusivity, then re-validating all 41 saved probes.
+Rebuilding with the sticky quad-lane blend and L1 fanout fixes, then re-checking all 41 saved probes.

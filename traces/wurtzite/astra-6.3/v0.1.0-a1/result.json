@@ -1,0 +1,120 @@
+{
+ "id": "67bb8c76-28cb-4790-86a0-b8e18286a922",
+ "task_name": "ddr5-rfm-dualcore-rtl-probe-vp",
+ "trial_name": "ddr5-rfm-dualcore-rtl-probe-vp__wW6Chqh",
+ "trial_uri": "file:///host/bsmoke/run/dy01/astra63x-smoke-1/astra63x-smoke-1/ddr5-rfm-dualcore-rtl-probe-vp__wW6Chqh",
+ "task_id": {
+  "path": "/host/bsmoke/pkg/dy01/tasks/ddr5-rfm-dualcore-rtl-probe-vp"
+ },
+ "source": null,
+ "task_checksum": "bd0bc05e091724df5565e8e8c6e36c76d3d634ca7f02e416d54d6092a2555fc9",
+ "config": {
+  "task": {
+   "path": "/host/bsmoke/pkg/dy01/tasks/ddr5-rfm-dualcore-rtl-probe-vp",
+   "git_url": null,
+   "git_commit_id": null,
+   "name": null,
+   "ref": null,
+   "overwrite": false,
+   "download_dir": null,
+   "source": null
+  },
+  "trial_name": "ddr5-rfm-dualcore-rtl-probe-vp__wW6Chqh",
+  "trials_dir": "/host/bsmoke/run/dy01/astra63x-smoke-1/astra63x-smoke-1",
+  "install_only": false,
+  "timeout_multiplier": 1.0,
+  "agent_timeout_multiplier": null,
+  "verifier_timeout_multiplier": null,
+  "agent_setup_timeout_multiplier": 5.0,
+  "environment_build_timeout_multiplier": null,
+  "agent": {
+   "name": "codex",
+   "import_path": null,
+   "model_name": "gpt-6.3-astra",
+   "n_concurrent": null,
+   "concurrency_group": null,
+   "skills": [],
+   "override_timeout_sec": null,
+   "override_setup_timeout_sec": null,
+   "max_timeout_sec": null,
+   "resume_trajectory": false,
+   "load_trajectory": null,
+   "extra_allowed_hosts": [],
+   "kwargs": {
+    "version": "0.171.0",
+    "reasoning_effort": "xhigh",
+    "web_search": "disabled"
+   },
+   "mcp_servers": []
+  },
+  "environment": {
+   "type": "docker",
+   "import_path": null,
+   "force_build": false,
+   "delete": true,
+   "cpu_enforcement_policy": "auto",
+   "memory_enforcement_policy": "auto",
+   "override_cpus": null,
+   "override_memory_mb": null,
+   "override_storage_mb": null,
+   "override_gpus": null,
+   "override_tpu": null,
+   "mounts": null,
+   "extra_docker_compose": [],
+   "kwargs": {},
+   "extra_allowed_hosts": []
+  },
+  "verifier": {
+   "override_timeout_sec": null,
+   "max_timeout_sec": null,
+   "disable": false,
+   "rollout_kind": "genuine"
+  },
+  "artifacts": [],
+  "extra_instruction_paths": [],
+  "job_id": "a3b39242-64f5-4638-81c9-86fe6801ed9e",
+  "usage_context": {},
+  "source_trial": null
+ },
+ "agent_info": {
+  "name": "codex",
+  "version": "0.171.0",
+  "model_info": {
+   "name": "gpt-6.3-astra",
+   "provider": "openai"
+  }
+ },
+ "agent_result": {
+  "n_input_tokens": 19199389,
+  "n_cache_tokens": 19017536,
+  "n_output_tokens": 96660,
+  "rollout_details": null,
+  "metadata": null
+ },
+ "verifier_result": {
+  "rewards": {
+   "reward": 0.0
+  }
+ },
+ "verifier_environment_mode": "separate",
+ "exception_info": null,
+ "started_at": "2026-12-19T23:29:35.830803Z",
+ "finished_at": "2026-12-20T00:17:43.735611Z",
+ "environment_setup": {
+  "started_at": "2026-12-19T23:29:36.026491Z",
+  "finished_at": "2026-12-19T23:31:39.457776Z"
+ },
+ "agent_setup": {
+  "started_at": "2026-12-19T23:31:39.639614Z",
+  "finished_at": "2026-12-19T23:33:30.847739Z"
+ },
+ "agent_execution": {
+  "started_at": "2026-12-19T23:33:30.973986Z",
+  "finished_at": "2026-12-20T00:16:55.375523Z"
+ },
+ "verifier": {
+  "started_at": "2026-12-20T00:17:12.661450Z",
+  "finished_at": "2026-12-20T00:17:43.735593Z"
+ },
+ "step_results": null
+}

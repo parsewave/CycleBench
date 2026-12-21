@@ -1,0 +1,27 @@
+I'm compiling and running the updated regression suite across all 767 saved probes; waiting for the results.
+Running the P97 L2/directory timing sweeps; waiting for the remaining probe results.
+Testing the updated build against all 1,007 saved probes now.
+Running the updated suite against all 1,007 saved probes.
+Running the three targeted probe sweeps (MSHR release timing and snoop port contention) now.
+Verifying 1,027/1,028 exact matches and comparing `#484` against the sole remaining mismatch (`#489`).
+Testing the `WB_ACK` timing fix across all 1,028 saved probes.
+Running the `p115` isolation probe batch to pinpoint the exact causes of the five new stress-test diffs.
+Testing `t_rtp = 2` and the `write_drain_mode` fix across all 1,061 saved probes.
+root agent idle; waiting for 1 background task(s) to finish
+Testing the `t_wr_pre` and write-drain hysteresis variants locally against all 1,061 probes.
+Testing the scrub-clean WBB timing fix on all 1,061 probes and submitting the `p116` isolation batch.
+Waiting for the `p117` probe batch and regression comparison to finish.
+Waiting for the regression run with `MP_DIRTY_WB_HOLD` to finish.
+Waiting for the `p118` regression comparison to finish.
+Waiting for the 5 Directory arbitration candidate sweeps to complete.
+Waiting for the `MSG_SC_FAIL` and Directory arbitration sweep results.
+Waiting for the regression run after the WBB back-invalidation and `MSG_SC_FAIL` fixes.
+Waiting for the strict PAR-BS batch priority tests across all 1,099 probes.
+Waiting for the prefetch admission threshold sweep across all 1,099 probes.
+Waiting for `task-768` notification (and ready to test the `mc.req_skid` fix next!).
+Waiting for `task-772` (`req_skid_fix` test) to finish.
+Waiting for `task-776` (`#1103` MC and `#1108` trace) to complete.
+Waiting for the `#1108` digest check and `#193` trace.
+Waiting for the MC PAR-BS and prefetch priority tests across all 1,109 probes.
+Waiting for `task-788` (`demand_gt_pf`) to complete.
+Waiting for `task-799` (`#1118` / `#1119` results) to finish.

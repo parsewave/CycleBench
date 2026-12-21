@@ -1,0 +1,33 @@
+I set up the probe caching/logging harness in `scratch/` and verified the loopback probe service with a 128-op smoke test (`133` cycles, digest `0x00000081`). Next, I'll run a microbenchmark sweep over `CONST_MAC` lengths, `val`, and `imm` values to characterize the front-end pipeline and operand-dependent iterative multiplier.
+I've mapped out the front-end pipeline and iterative multiplier:
+- **Multiplier latency** depends solely on `|val|` (signed 32-bit magnitude): `1` cycle (`1..0xFF`), `2` (`0x100..0xFFFF`), `3` (`0x10000..0xFFFFFF`), `4` (`>= 0x1000000`), unpipelined per stream.
+- **CSR fetch** costs 1 cycle per non-empty row header plus 1 cycle per entry (empty rows emit their op on the header cycle), buffered by the 8-entry CSR FIFO.
+- **Dual-stream checkpoints** fire at the end of a cycle once combined retired ops reach a 128-op boundary (capturing both streams' updates if they retire on the same cycle).
+
+Next, I'll probe the store buffer capacity/drain rates, `SPMV` baseline and zero-skip behavior, and store-to-load forwarding/cache interaction.
+I characterized the store buffer and basic cache-hit behavior:
+- **Store buffer** holds 4 entries and drains at 1 store every 2 cycles into the 8-entry DRAM request window (row-conflict stores take 11 cycles each in the same bank). Same-stream `SPMV` reads hit and forward from the store buffer while the store is resident; cross-stream reads snoop and stall until the store drains.
+- **Stores to cached lines** update the cache line in place without invalidating it.
+- **`SPMV` cache hits** have the exact same latency and 1-op/cycle throughput as `CONST_MAC`, and `SPMV` multiplier latency depends only on `val` (not `x[col]`).
+
+Next, I'll probe isolated single-row `SPMV` sequences (with no intermediate stores) to measure DRAM read timing, MSHR count and waiter merging, cache replacement policy, and Victim Buffer capacity/latency.
+I finished characterizing the cache, MSHR, Victim Buffer, and Gather Service:
+- **Vector cache** uses 3-bit binary Tree-PLRU (4 ways, 32 sets).
+- **Victim Buffer** holds 4 entries and swaps into the Tree-PLRU victim way (updating Tree-PLRU) on a VB hit.
+- **MSHRs** hold up to 4 merged waiters; on fill, the primary waiter retires while subsequent cache hits in the Gather Service take priority over draining the remaining MSHR waiters on the 1-response/cycle port.
+- **Gather Service** shares 1 cache port across both streams, supports cross-stream line coalescing (2 ops/cycle when both hit the same cache line, even on different words), and applies recent-line preference with starvation fairness (`~68:60` for hot vs. 16-line cycling).
+
+Next, I'll probe `UPD` atomic read-modify-writes, dirty evictions / Write-Back Buffer (WBB) behavior, and the stride prefetcher (`row_tag`, training length, strides, and degree).
+I characterized `UPD`, dirty evictions / WBB, and the stride prefetcher:
+- **`UPD`**: `val == 0` skips data access; nonzero `UPD` ignores multiplier bit-width, has no final-row `+1` store cycle, takes 2 cache-port cycles per hit (read + modify/write), and never cross-stream coalesces.
+- **Dirty lines & WBB**: Evicted dirty lines enter the Victim Buffer first (and are not protected from Tree-PLRU eviction); when evicted from the VB they enter the WBB and drain back to DRAM.
+- **Stride prefetcher**: Trains per `row_tag` on cache misses (including `UPD`), triggers on the 3rd consecutive strided miss (2nd matching stride, positive or negative up to at least ±16 words, not +64), and prefetches the next strided line.
+
+Next, I'll probe the DRAM controller's idle auto-precharge timeout, write-to-read turnaround (`tWTR`), and all-bank refresh interval/duration (`tREFI`/`tRFC`).
+I have finished the initial characterization across all subsystems, including DRAM refresh (`tREFI = 1024`, `tRFC = 8`, postponed when busy with a forced precharge + refresh window), bank idle auto-precharge (`tRP = 3`, `tRCD = 3`), `tWTR = 3`, WBB watermark behavior, and the stride prefetcher's 4-bit signed line stride (`-8..+7`), 8 training rows, 32 per-set conflict marks, and `0..7` unused-prefetch debt counter.
+
+Next, I'll implement the v1 cycle-accurate SystemC/TLM-2.0 model in [device_vp.h](file:///app/vp/device_vp.h) and [device_vp.cpp](file:///app/vp/device_vp.cpp), build `/app/vp/build/device_vp`, and evaluate it offline against all 852 saved probes to systematically eliminate every remaining cycle discrepancy.
+root agent idle; waiting for 1 background task(s) to finish
+I launched a Python sweep testing the beat-based 8-entry DRAM request window model against 78 archived DRAM x-ray probes; waiting for it to finish so we can inspect the highest-scoring configurations and remaining diffs.
+Running the sweep over `age_th` (14–24), `hit_cap` (4–16), and `pop_delay` (0–2) for the beat-based DRAM scheduler; waiting for completion.
+Running the sweep over MSHR beat push ordering (`fixed`, `rr_beat`, `rr_burst`, `oldest`), per-bank vs. global FR-FCFS, row-hit caps, and age thresholds against all 78 DRAM x-ray probes; waiting for results.

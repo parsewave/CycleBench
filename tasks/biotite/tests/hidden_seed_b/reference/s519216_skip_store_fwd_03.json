@@ -1,0 +1,39 @@
+{
+  "done": {
+    "digest_s0": "01e5cc76",
+    "digest_s1": "0e139276",
+    "total_ops": 512
+  },
+  "group": "skip_store_fwd",
+  "intervals": [
+    {
+      "cycles": 84,
+      "digest_s0": "2e63db86",
+      "digest_s1": "b263880f",
+      "index": 0
+    },
+    {
+      "cycles": 80,
+      "digest_s0": "2bb6746d",
+      "digest_s1": "5fab6ed4",
+      "index": 1
+    },
+    {
+      "cycles": 143,
+      "digest_s0": "665ab830",
+      "digest_s1": "21259e09",
+      "index": 2
+    },
+    {
+      "cycles": 986,
+      "digest_s0": "01e5cc76",
+      "digest_s1": "0e139276",
+      "index": 3
+    }
+  ],
+  "mode": "normal",
+  "program": "s519216_skip_store_fwd_03.spmv",
+  "program_sha256": "3562f45c76a70ab050f759461b094ad6f6201d9d4952bad805077b403645c4be",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "4f2555cc2501c08cedea9063fc6568fc4c1739816e78f44fc5d911c2f49d2421"
+}

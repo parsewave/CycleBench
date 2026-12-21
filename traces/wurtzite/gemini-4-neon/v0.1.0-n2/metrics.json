@@ -1,0 +1,17 @@
+{
+ "task": "ddr5-rfm-dualcore-rtl-probe-vp",
+ "model": "google/gemini-4-neon",
+ "label": "gemini-4-neon",
+ "trial": 2,
+ "harness": "antigravity-cli (agy), Gateway Gemini gateway",
+ "reasoning_effort": "xhigh",
+ "web_tools": "off",
+ "reward": 0.16,
+ "rewards": {
+  "reward": 0.16
+ },
+ "session_end": "AgentTimeoutError",
+ "started_at": "2026-12-20T12:24:26.429646Z",
+ "agent_minutes": 180.1,
+ "scoring": "verifier of the session"
+}

@@ -1,0 +1,93 @@
+{
+  "done": {
+    "digest_s0": "b5024b31",
+    "digest_s1": "78d951be",
+    "total_ops": 1664
+  },
+  "group": "full_long",
+  "intervals": [
+    {
+      "cycles": 602,
+      "digest_s0": "816a158f",
+      "digest_s1": "da3f6002",
+      "index": 0
+    },
+    {
+      "cycles": 518,
+      "digest_s0": "00a45d2f",
+      "digest_s1": "5d54a6d9",
+      "index": 1
+    },
+    {
+      "cycles": 1284,
+      "digest_s0": "da112417",
+      "digest_s1": "3942570e",
+      "index": 2
+    },
+    {
+      "cycles": 1110,
+      "digest_s0": "5ee100d8",
+      "digest_s1": "f8227d2b",
+      "index": 3
+    },
+    {
+      "cycles": 1898,
+      "digest_s0": "9e062274",
+      "digest_s1": "c3d67cdd",
+      "index": 4
+    },
+    {
+      "cycles": 1672,
+      "digest_s0": "5c1739cd",
+      "digest_s1": "e5979479",
+      "index": 5
+    },
+    {
+      "cycles": 1899,
+      "digest_s0": "dbc66a6d",
+      "digest_s1": "7e0ca018",
+      "index": 6
+    },
+    {
+      "cycles": 2508,
+      "digest_s0": "9ef3e03e",
+      "digest_s1": "bf71b073",
+      "index": 7
+    },
+    {
+      "cycles": 2602,
+      "digest_s0": "12598da8",
+      "digest_s1": "37cf1b2a",
+      "index": 8
+    },
+    {
+      "cycles": 2588,
+      "digest_s0": "4b31b502",
+      "digest_s1": "51be78d9",
+      "index": 9
+    },
+    {
+      "cycles": 1439,
+      "digest_s0": "1b5024b3",
+      "digest_s1": "8d951be7",
+      "index": 10
+    },
+    {
+      "cycles": 1396,
+      "digest_s0": "98da8125",
+      "digest_s1": "b2a37cf1",
+      "index": 11
+    },
+    {
+      "cycles": 940,
+      "digest_s0": "b5024b31",
+      "digest_s1": "78d951be",
+      "index": 12
+    }
+  ],
+  "mode": "normal",
+  "program": "s266322_full_long_55.spmv",
+  "program_sha256": "dd63465984a9599ed2d0cd8c150fb27f167ec5c595d5b721185ae2fd1343ead4",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "625295d487d92f4fc4f97bd5d406a9befc695691bc2c9384cd68161a71b72e62"
+}

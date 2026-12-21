@@ -1,0 +1,111 @@
+{
+  "done": {
+    "digest_s0": "af5c63fb",
+    "digest_s1": "1cb88c6d",
+    "total_ops": 2048
+  },
+  "group": "full_long",
+  "intervals": [
+    {
+      "cycles": 539,
+      "digest_s0": "b5e985b6",
+      "digest_s1": "4016852a",
+      "index": 0
+    },
+    {
+      "cycles": 797,
+      "digest_s0": "575a8e3c",
+      "digest_s1": "c8ca4c22",
+      "index": 1
+    },
+    {
+      "cycles": 1243,
+      "digest_s0": "d9d8f8de",
+      "digest_s1": "4c102f76",
+      "index": 2
+    },
+    {
+      "cycles": 1397,
+      "digest_s0": "8ff8223b",
+      "digest_s1": "bacfe362",
+      "index": 3
+    },
+    {
+      "cycles": 1549,
+      "digest_s0": "f33ef1d9",
+      "digest_s1": "179f0090",
+      "index": 4
+    },
+    {
+      "cycles": 1602,
+      "digest_s0": "87d6d926",
+      "digest_s1": "064d8daf",
+      "index": 5
+    },
+    {
+      "cycles": 1363,
+      "digest_s0": "e4b7bb31",
+      "digest_s1": "155947e6",
+      "index": 6
+    },
+    {
+      "cycles": 1674,
+      "digest_s0": "b9e1370c",
+      "digest_s1": "4db8844a",
+      "index": 7
+    },
+    {
+      "cycles": 2327,
+      "digest_s0": "3328f745",
+      "digest_s1": "b33a5674",
+      "index": 8
+    },
+    {
+      "cycles": 2476,
+      "digest_s0": "ed8261c5",
+      "digest_s1": "0113f4f9",
+      "index": 9
+    },
+    {
+      "cycles": 2835,
+      "digest_s0": "f5c63fba",
+      "digest_s1": "fdcba283",
+      "index": 10
+    },
+    {
+      "cycles": 3268,
+      "digest_s0": "d718feeb",
+      "digest_s1": "b472e231",
+      "index": 11
+    },
+    {
+      "cycles": 1741,
+      "digest_s0": "baf5c63f",
+      "digest_s1": "cb88c6d1",
+      "index": 12
+    },
+    {
+      "cycles": 1094,
+      "digest_s0": "8feebd71",
+      "digest_s1": "231b472e",
+      "index": 13
+    },
+    {
+      "cycles": 1287,
+      "digest_s0": "8feebd71",
+      "digest_s1": "231b472e",
+      "index": 14
+    },
+    {
+      "cycles": 941,
+      "digest_s0": "af5c63fb",
+      "digest_s1": "1cb88c6d",
+      "index": 15
+    }
+  ],
+  "mode": "normal",
+  "program": "s519216_full_long_22.spmv",
+  "program_sha256": "264e0c234379aac9b57ffd9cddb051a8184ddb12dc65f87f3842860ebd859981",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "ecafe74713bbfb8385a7975f5639e58c4cb025fee9ae447f0b684b5ba0e0a73c"
+}

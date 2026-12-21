@@ -1,0 +1,27 @@
+{
+  "done": {
+    "digest_s0": "808d3c7e",
+    "digest_s1": "a045067c",
+    "total_ops": 256
+  },
+  "group": "mac_iter",
+  "intervals": [
+    {
+      "cycles": 127,
+      "digest_s0": "abaadb1c",
+      "digest_s1": "332d95f0",
+      "index": 0
+    },
+    {
+      "cycles": 129,
+      "digest_s0": "808d3c7e",
+      "digest_s1": "a045067c",
+      "index": 1
+    }
+  ],
+  "mode": "normal",
+  "program": "s519216_mac_iter_00.spmv",
+  "program_sha256": "9235e7ea98936977f79329cade678b1b45296496018ef0f3b95018dd1524d9e6",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "3b3ab0120facc8926bc6a22b8ef92844617490bfbdde9b930c2651d2e265ed7a"
+}

@@ -1,0 +1,93 @@
+{
+  "done": {
+    "digest_s0": "fa23cb3c",
+    "digest_s1": "30248813",
+    "total_ops": 1664
+  },
+  "group": "full_long",
+  "intervals": [
+    {
+      "cycles": 618,
+      "digest_s0": "a34287a8",
+      "digest_s1": "6331e23c",
+      "index": 0
+    },
+    {
+      "cycles": 576,
+      "digest_s0": "1e1a4ccf",
+      "digest_s1": "f00f34ee",
+      "index": 1
+    },
+    {
+      "cycles": 1634,
+      "digest_s0": "996ba832",
+      "digest_s1": "7e6fa281",
+      "index": 2
+    },
+    {
+      "cycles": 1359,
+      "digest_s0": "e3b4e92e",
+      "digest_s1": "50981cef",
+      "index": 3
+    },
+    {
+      "cycles": 1697,
+      "digest_s0": "0efe957f",
+      "digest_s1": "d69034cd",
+      "index": 4
+    },
+    {
+      "cycles": 1664,
+      "digest_s0": "4c1f4046",
+      "digest_s1": "e4d6bb45",
+      "index": 5
+    },
+    {
+      "cycles": 2154,
+      "digest_s0": "668fc8b1",
+      "digest_s1": "b2a492c1",
+      "index": 6
+    },
+    {
+      "cycles": 2603,
+      "digest_s0": "cb3cfa23",
+      "digest_s1": "2f97bb06",
+      "index": 7
+    },
+    {
+      "cycles": 2856,
+      "digest_s0": "f3e88f2c",
+      "digest_s1": "c0d45e33",
+      "index": 8
+    },
+    {
+      "cycles": 3202,
+      "digest_s0": "9e7d11e5",
+      "digest_s1": "49102660",
+      "index": 9
+    },
+    {
+      "cycles": 1978,
+      "digest_s0": "cfa23cb3",
+      "digest_s1": "02488133",
+      "index": 10
+    },
+    {
+      "cycles": 1244,
+      "digest_s0": "79679f44",
+      "digest_s1": "40998124",
+      "index": 11
+    },
+    {
+      "cycles": 1131,
+      "digest_s0": "fa23cb3c",
+      "digest_s1": "30248813",
+      "index": 12
+    }
+  ],
+  "mode": "normal",
+  "program": "s266322_full_long_42.spmv",
+  "program_sha256": "4d4286ddeb27735d7b67922cacb7e058ee9991568095dd9ddb8aab94c7479375",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "c4fa5ac4d1d42952d698c24057063a963a8f6c954b48ead2b93d92ca8b4b8de6"
+}

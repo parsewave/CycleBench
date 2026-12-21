@@ -1,0 +1,27 @@
+services:
+  rtlsim:
+    build:
+      context: ./rtlsim
+    init: true
+    cpus: 2
+    mem_limit: 4g
+    pids_limit: 256
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    environment:
+      PROBE_TOKEN: "${PROBE_TOKEN:-}"
+    healthcheck:
+      test:
+        - CMD
+        - python3
+        - -c
+        - >-
+          import os,http.client;
+          t=os.getenv('PROBE_TOKEN','');
+          c=http.client.HTTPConnection('127.0.0.1',8790,timeout=4);
+          c.request('GET','/health',headers={'Authorization':'Bearer '+t} if t else {});
+          exit(0 if c.getresponse().status==200 else 1)
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 3s

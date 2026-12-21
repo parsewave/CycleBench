@@ -1,0 +1,16 @@
+{
+  "all_match": true,
+  "binary_sha256": "8cdec747085c5af1795393a3b4b819bb63385dc5ecb43a5bb463e090b24643c0",
+  "sets": {
+    "hidden_seed_a": {
+      "all_match": true,
+      "matched": 88,
+      "programs": 88
+    },
+    "hidden_seed_b": {
+      "all_match": true,
+      "matched": 88,
+      "programs": 88
+    }
+  }
+}

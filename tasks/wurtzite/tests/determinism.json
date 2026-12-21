@@ -1,0 +1,30 @@
+{
+  "disjoint": true,
+  "equal": true,
+  "independent_binary_sha256": "d08f172bfa56d7230bdc1b804db6ef1c58ffbe4eebc504633afcb73185414ee6",
+  "inputs": {
+    "build.sh": "32f0ad7e834863226c97a6b1edb961ff7318bc1445356564c1c2ce9e1e3ddcda",
+    "device_vp": "6400ba7374d496a8567c5907edc238eee481e12e7619597545c7a23e069eb1ee",
+    "harness/main.cpp": "8c5ee587259cfd423136b676d246315ee7a26eee30e285888fab48f5107858c4"
+  },
+  "link_inputs": {
+    "libVchip.a": "99916b58b034fcea7e3f6f48e665e396a5a9d8134dc2f18073400b1367942464",
+    "libverilated.a": "47628078d53e874e8e6bde644301d683cb54f1b29570b6aabaaae376b483bf9c"
+  },
+  "observer_binary_sha256": "61dd58bcc340c9d927854c4ba9f07b304c5a87a6d47e87de4e0a12030995cc6b",
+  "observer_source_sha256": "199616c7a24dd86b9d1f00edf3464d8d45009f8737fc53dfb8fb9104e0514cc3",
+  "sets": {
+    "hidden_seed_a": {
+      "determinism_sha256": "dba4a476f8f08fc022a051d40a48436d27b930dd431336da5fcdf181d928b370",
+      "equal": true,
+      "independent_matches": 84,
+      "observer_sha256": "0f91bc81209a26cc62d72c07bef568e273cbdd3ed6991ab4c8d7ab911f26502b",
+      "programs": 84,
+      "references_sha256": "2cac63a72d0d4bf1fca69ee9da84deb0616d7bc974154dd19b3f321758f496df",
+      "run1_sha256": "8ef5b26d3298cafd7c341c95b35feb144e571084b43d25564dbb1ad07d4ffb1d",
+      "run2_sha256": "8ef5b26d3298cafd7c341c95b35feb144e571084b43d25564dbb1ad07d4ffb1d",
+      "simulator_sha256": "6400ba7374d496a8567c5907edc238eee481e12e7619597545c7a23e069eb1ee"
+    }
+  },
+  "simulator_sha256": "6400ba7374d496a8567c5907edc238eee481e12e7619597545c7a23e069eb1ee"
+}

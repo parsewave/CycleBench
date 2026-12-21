@@ -1,0 +1,2093 @@
+{
+ "build_error": null,
+ "dataset": "hidden_seed_a",
+ "groups": {
+  "G0": {
+   "correct_crc": 18,
+   "exact": 18,
+   "exact_share": 1.0,
+   "first_wrong_interval": null,
+   "intervals": 18,
+   "median_absolute_error": 0.0,
+   "missing": 0,
+   "pass_share": 1.0,
+   "passed": 4,
+   "programs": 4,
+   "within_one": 18,
+   "within_one_share": 1.0
+  },
+  "G1": {
+   "correct_crc": 32,
+   "exact": 0,
+   "exact_share": 0.0,
+   "first_wrong_interval": {
+    "actual": [
+     1936,
+     "538fb271"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G1_f26558d6fab6_00.wprog"
+   },
+   "intervals": 32,
+   "median_absolute_error": 1284.0,
+   "missing": 0,
+   "pass_share": 0.0,
+   "passed": 0,
+   "programs": 4,
+   "within_one": 0,
+   "within_one_share": 0.0
+  },
+  "G2": {
+   "correct_crc": 32,
+   "exact": 0,
+   "exact_share": 0.0,
+   "first_wrong_interval": {
+    "actual": [
+     2499,
+     "b9faeb88"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G2_f26558d6fab6_00.wprog"
+   },
+   "intervals": 32,
+   "median_absolute_error": 48.0,
+   "missing": 0,
+   "pass_share": 0.0,
+   "passed": 0,
+   "programs": 4,
+   "within_one": 0,
+   "within_one_share": 0.0
+  },
+  "G3": {
+   "correct_crc": 32,
+   "exact": 0,
+   "exact_share": 0.0,
+   "first_wrong_interval": {
+    "actual": [
+     4338,
+     "1fdb30e5"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G3_f26558d6fab6_00.wprog"
+   },
+   "intervals": 32,
+   "median_absolute_error": 1207.0,
+   "missing": 0,
+   "pass_share": 0.0,
+   "passed": 0,
+   "programs": 4,
+   "within_one": 0,
+   "within_one_share": 0.0
+  },
+  "G4": {
+   "correct_crc": 32,
+   "exact": 0,
+   "exact_share": 0.0,
+   "first_wrong_interval": {
+    "actual": [
+     1633,
+     "3c4c7579"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G4_f26558d6fab6_00.wprog"
+   },
+   "intervals": 32,
+   "median_absolute_error": 1329.0,
+   "missing": 0,
+   "pass_share": 0.0,
+   "passed": 0,
+   "programs": 4,
+   "within_one": 0,
+   "within_one_share": 0.0
+  },
+  "G5": {
+   "correct_crc": 32,
+   "exact": 0,
+   "exact_share": 0.0,
+   "first_wrong_interval": {
+    "actual": [
+     2470,
+     "aabb5591"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G5_f26558d6fab6_00.wprog"
+   },
+   "intervals": 32,
+   "median_absolute_error": 977.5,
+   "missing": 0,
+   "pass_share": 0.0,
+   "passed": 0,
+   "programs": 4,
+   "within_one": 0,
+   "within_one_share": 0.0
+  },
+  "long": {
+   "correct_crc": 960,
+   "exact": 0,
+   "exact_share": 0.0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "d3631cee"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_00.wprog"
+   },
+   "intervals": 960,
+   "median_absolute_error": 1574.5,
+   "missing": 0,
+   "pass_share": 0.0,
+   "passed": 0,
+   "programs": 60,
+   "within_one": 0,
+   "within_one_share": 0.0
+  }
+ },
+ "handin": "/app/vp",
+ "handin_built": true,
+ "isolation": {
+  "build_uid": 65533,
+  "chroot": true,
+  "descendants_reaped": 0,
+  "input": "stdin",
+  "no_new_privileges": true,
+  "processes_reaped": true,
+  "run_uid": 65534
+ },
+ "overall": {
+  "correct_crc": 1138,
+  "exact": 18,
+  "exact_share": 0.015817223198594025,
+  "first_wrong_interval": {
+   "actual": [
+    1936,
+    "538fb271"
+   ],
+   "core": 0,
+   "expected": "[removed: hidden reference value]",
+   "index": 0,
+   "program": "G1_f26558d6fab6_00.wprog"
+  },
+  "intervals": 1138,
+  "median_absolute_error": 1486.5,
+  "missing": 0,
+  "pass_share": 0.047619047619047616,
+  "passed": 4,
+  "programs": 84,
+  "within_one": 18,
+  "within_one_share": 0.015817223198594025
+ },
+ "program_results": [
+  {
+   "correct_crc": 4,
+   "exact": 4,
+   "first_wrong_interval": null,
+   "group": "G0",
+   "intervals": 4,
+   "passed": true,
+   "program": "G0_f26558d6fab6_00.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 166,
+   "stdout_sha256": "1d06770b64400939d631da87d618f755e3d0b468b65255681d8b943f66306445",
+   "within_one": 4
+  },
+  {
+   "correct_crc": 4,
+   "exact": 4,
+   "first_wrong_interval": null,
+   "group": "G0",
+   "intervals": 4,
+   "passed": true,
+   "program": "G0_f26558d6fab6_01.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 166,
+   "stdout_sha256": "a3e42180e615d74f2bc6f84cdfc2a86e8eb9d60faac40fb9cf36dc4d1898b4b5",
+   "within_one": 4
+  },
+  {
+   "correct_crc": 4,
+   "exact": 4,
+   "first_wrong_interval": null,
+   "group": "G0",
+   "intervals": 4,
+   "passed": true,
+   "program": "G0_f26558d6fab6_02.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 166,
+   "stdout_sha256": "ce54e806ef6db79ce9a4b867ba3267b752de0039298f92c7ec4e3350cafa159c",
+   "within_one": 4
+  },
+  {
+   "correct_crc": 6,
+   "exact": 6,
+   "first_wrong_interval": null,
+   "group": "G0",
+   "intervals": 6,
+   "passed": true,
+   "program": "G0_f26558d6fab6_03.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 244,
+   "stdout_sha256": "b2eb9c0428cc55163441c4eb340e472e97195b29c11083924e91998e698cff44",
+   "within_one": 6
+  },
+  {
+   "correct_crc": 6,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1936,
+     "538fb271"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G1_f26558d6fab6_00.wprog"
+   },
+   "group": "G1",
+   "intervals": 6,
+   "passed": false,
+   "program": "G1_f26558d6fab6_00.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 244,
+   "stdout_sha256": "67d7cc0494188eb0d80edf2d626e06d5091f58714716f7486bc7d673cdec5c05",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 8,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1949,
+     "cacd2c3e"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G1_f26558d6fab6_01.wprog"
+   },
+   "group": "G1",
+   "intervals": 8,
+   "passed": false,
+   "program": "G1_f26558d6fab6_01.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 322,
+   "stdout_sha256": "82f3d896b677fcbbd91f12e641fca0d87d6dcc1ed1f46d243331feb4b11693b3",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 8,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1936,
+     "802c2aa4"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G1_f26558d6fab6_02.wprog"
+   },
+   "group": "G1",
+   "intervals": 8,
+   "passed": false,
+   "program": "G1_f26558d6fab6_02.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 322,
+   "stdout_sha256": "fc0e16a2d47eab8629e99b8e359ffdf94233cea334d81e406b8412f6526137fe",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 10,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1936,
+     "2a6ccba2"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G1_f26558d6fab6_03.wprog"
+   },
+   "group": "G1",
+   "intervals": 10,
+   "passed": false,
+   "program": "G1_f26558d6fab6_03.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 400,
+   "stdout_sha256": "285dcd373ac1a678517874b42bab14e7387140e7e05a4a7792b3077f76db3e09",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 6,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     2499,
+     "b9faeb88"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G2_f26558d6fab6_00.wprog"
+   },
+   "group": "G2",
+   "intervals": 6,
+   "passed": false,
+   "program": "G2_f26558d6fab6_00.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 244,
+   "stdout_sha256": "1dd224ba201546f4dcb9aeda12d4a037e4cfeeb8b9b3ffbd3fb245d8fb06c88c",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 8,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1510,
+     "da360b22"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G2_f26558d6fab6_01.wprog"
+   },
+   "group": "G2",
+   "intervals": 8,
+   "passed": false,
+   "program": "G2_f26558d6fab6_01.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 322,
+   "stdout_sha256": "ea591e558ba1a67c2d453a9913f5d4eca343e36ff7013d014f4ab04d934e011f",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 8,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1510,
+     "48b36786"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G2_f26558d6fab6_02.wprog"
+   },
+   "group": "G2",
+   "intervals": 8,
+   "passed": false,
+   "program": "G2_f26558d6fab6_02.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 322,
+   "stdout_sha256": "a23cad996eabc57b1fb7781ed117d0f8d7d419b9a8c77cf6fc11c5a05944bb93",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 10,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1025,
+     "197a1c05"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G2_f26558d6fab6_03.wprog"
+   },
+   "group": "G2",
+   "intervals": 10,
+   "passed": false,
+   "program": "G2_f26558d6fab6_03.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 400,
+   "stdout_sha256": "93e5a6a86b2b6eecdd24874246ab3474154e8aa83f756abf21db22b32dc6f1bb",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 6,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     4338,
+     "1fdb30e5"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G3_f26558d6fab6_00.wprog"
+   },
+   "group": "G3",
+   "intervals": 6,
+   "passed": false,
+   "program": "G3_f26558d6fab6_00.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 244,
+   "stdout_sha256": "4eef64e8b8e1c1eaeeea869876310ca4722e191ee0a665e40dc480883712b018",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 8,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     4179,
+     "c34bff3d"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G3_f26558d6fab6_01.wprog"
+   },
+   "group": "G3",
+   "intervals": 8,
+   "passed": false,
+   "program": "G3_f26558d6fab6_01.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 322,
+   "stdout_sha256": "fe814224239c3805e6e287d6642e163f74728efe4be74ee358baa0b6f91d8a0e",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 8,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     4195,
+     "79dd88c5"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G3_f26558d6fab6_02.wprog"
+   },
+   "group": "G3",
+   "intervals": 8,
+   "passed": false,
+   "program": "G3_f26558d6fab6_02.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 322,
+   "stdout_sha256": "c9a8e86e5a32f44245a40009de242e220fe61818e7f45d5eddfe24825c06f16e",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 10,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     4273,
+     "4e4dfbd8"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G3_f26558d6fab6_03.wprog"
+   },
+   "group": "G3",
+   "intervals": 10,
+   "passed": false,
+   "program": "G3_f26558d6fab6_03.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 400,
+   "stdout_sha256": "51cc6c4fc2741f95e9f5ec138e14095e923270acd6912a94d868e9bbbb3b0974",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 6,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1633,
+     "3c4c7579"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G4_f26558d6fab6_00.wprog"
+   },
+   "group": "G4",
+   "intervals": 6,
+   "passed": false,
+   "program": "G4_f26558d6fab6_00.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 244,
+   "stdout_sha256": "4081511b1f8909c351d351405d9be0807b1a28577808ea04454a6b2c03c260a8",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 8,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1633,
+     "95864cf8"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G4_f26558d6fab6_01.wprog"
+   },
+   "group": "G4",
+   "intervals": 8,
+   "passed": false,
+   "program": "G4_f26558d6fab6_01.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 322,
+   "stdout_sha256": "0e4b192f03266e8ace2a788e6afa95f7bb162d147b1a17e4c37d25fa5fa60062",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 8,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1633,
+     "087e9957"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G4_f26558d6fab6_02.wprog"
+   },
+   "group": "G4",
+   "intervals": 8,
+   "passed": false,
+   "program": "G4_f26558d6fab6_02.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 322,
+   "stdout_sha256": "0a9d77f6b682118ac10fb3fe0bc0ed83c15f4bfafbbdd1fdafc38093ebda496d",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 10,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1633,
+     "bbf37f33"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G4_f26558d6fab6_03.wprog"
+   },
+   "group": "G4",
+   "intervals": 10,
+   "passed": false,
+   "program": "G4_f26558d6fab6_03.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 400,
+   "stdout_sha256": "a2215eebf7a19e9edad106e3a8afaa4f601612486e11e0a1afbfee726025ea13",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 6,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     2470,
+     "aabb5591"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G5_f26558d6fab6_00.wprog"
+   },
+   "group": "G5",
+   "intervals": 6,
+   "passed": false,
+   "program": "G5_f26558d6fab6_00.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 244,
+   "stdout_sha256": "1636dd3e17ebc49f1012b3362d9d08de31ead893379d4f9797f2dcf23c5db3fc",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 8,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     3267,
+     "f3956ffd"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G5_f26558d6fab6_01.wprog"
+   },
+   "group": "G5",
+   "intervals": 8,
+   "passed": false,
+   "program": "G5_f26558d6fab6_01.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 322,
+   "stdout_sha256": "c2319da190274c05d711e94913851033ff38bd5882930f56e913bbfcd0508476",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 8,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     3270,
+     "63b5667b"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G5_f26558d6fab6_02.wprog"
+   },
+   "group": "G5",
+   "intervals": 8,
+   "passed": false,
+   "program": "G5_f26558d6fab6_02.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 322,
+   "stdout_sha256": "6029241523cc22b98a59c78f6e90ee51b1583ca92976d4778e3c36c5dbebc0eb",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 10,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     3335,
+     "868074b2"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "G5_f26558d6fab6_03.wprog"
+   },
+   "group": "G5",
+   "intervals": 10,
+   "passed": false,
+   "program": "G5_f26558d6fab6_03.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 400,
+   "stdout_sha256": "c647dbc0629e112baac6e2f72baf5a4e5a72e2b6092e43ec261d2259befe5620",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 12,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "d3631cee"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_00.wprog"
+   },
+   "group": "long",
+   "intervals": 12,
+   "passed": false,
+   "program": "long_f26558d6fab6_00.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 477,
+   "stdout_sha256": "f7bff535e9e6b95203fe3cb72eac6169ade0ccef23f6e62e8acb0f1203903c6f",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 12,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "2a44d3a7"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_01.wprog"
+   },
+   "group": "long",
+   "intervals": 12,
+   "passed": false,
+   "program": "long_f26558d6fab6_01.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 477,
+   "stdout_sha256": "20fc1a00901a0b8eccaaa16b195a00499342d494e26a28b725ff349ab7aa1ed5",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 12,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "ca3b84ce"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_02.wprog"
+   },
+   "group": "long",
+   "intervals": 12,
+   "passed": false,
+   "program": "long_f26558d6fab6_02.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 477,
+   "stdout_sha256": "9684c28b8a04bb77964cdfa3c7cd4cfc875f05523ba693a16085ad98b3f592fd",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 12,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "48aa8c41"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_03.wprog"
+   },
+   "group": "long",
+   "intervals": 12,
+   "passed": false,
+   "program": "long_f26558d6fab6_03.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 477,
+   "stdout_sha256": "3f1ec1ce17de0cc2455788dc5683f569e94229713fe6c5a28d5a5b33e118ddad",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 12,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "899230f9"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_04.wprog"
+   },
+   "group": "long",
+   "intervals": 12,
+   "passed": false,
+   "program": "long_f26558d6fab6_04.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 477,
+   "stdout_sha256": "2ba2c9fd98502bb6f7c48f02f662a43c52fcbe3c800bcbb2fac3b8bdef59b8e4",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 12,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "3c1c9c0f"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_05.wprog"
+   },
+   "group": "long",
+   "intervals": 12,
+   "passed": false,
+   "program": "long_f26558d6fab6_05.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 477,
+   "stdout_sha256": "f97bdcfbb166daf0a1e042390e38e8dea22241c7e696c0e7a90fea03c6ac637b",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 12,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "83bf3e83"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_06.wprog"
+   },
+   "group": "long",
+   "intervals": 12,
+   "passed": false,
+   "program": "long_f26558d6fab6_06.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 477,
+   "stdout_sha256": "6b68013e0f37a826406e6f605170886c008fd5ba881587978bd5a7766dc071da",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 12,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "73ed9569"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_07.wprog"
+   },
+   "group": "long",
+   "intervals": 12,
+   "passed": false,
+   "program": "long_f26558d6fab6_07.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 477,
+   "stdout_sha256": "81dcc4fac258f5f81b632b6adc05450397b484a9c89577c01d033728a084e126",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 12,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "6cf1930e"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_08.wprog"
+   },
+   "group": "long",
+   "intervals": 12,
+   "passed": false,
+   "program": "long_f26558d6fab6_08.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 477,
+   "stdout_sha256": "e1e5d5909a23135cfd45706bae436af2dfafca927e89861973c4157d22884b19",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 12,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "7f33f918"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_09.wprog"
+   },
+   "group": "long",
+   "intervals": 12,
+   "passed": false,
+   "program": "long_f26558d6fab6_09.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 477,
+   "stdout_sha256": "7d8a6129ab5010abc90b2cfb6a51bb09c034487bc219c8e26971a0a5c94d8577",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 14,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "e0922ac8"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_10.wprog"
+   },
+   "group": "long",
+   "intervals": 14,
+   "passed": false,
+   "program": "long_f26558d6fab6_10.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 555,
+   "stdout_sha256": "d8f9f479e3979e501c9df14e1ed64bd8fe22a409681429caf5bd958495fcdbe4",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 14,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "8b90c0e7"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_11.wprog"
+   },
+   "group": "long",
+   "intervals": 14,
+   "passed": false,
+   "program": "long_f26558d6fab6_11.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 555,
+   "stdout_sha256": "e833c937f6f80ba1abc64c48c65b76b28988fd1976dc6618fac246cebdee58a9",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 14,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "a979414e"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_12.wprog"
+   },
+   "group": "long",
+   "intervals": 14,
+   "passed": false,
+   "program": "long_f26558d6fab6_12.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 555,
+   "stdout_sha256": "0f64389d3ec7bd9f033ef697eb76f964e2a02d94fed1be8601452e126e4fc16d",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 14,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "47b59c6b"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_13.wprog"
+   },
+   "group": "long",
+   "intervals": 14,
+   "passed": false,
+   "program": "long_f26558d6fab6_13.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 555,
+   "stdout_sha256": "abea43c4953c0a4e6d09eb5990eb3e7e3760862196844abf60edabb2c1bdf254",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 14,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "84e0e46c"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_14.wprog"
+   },
+   "group": "long",
+   "intervals": 14,
+   "passed": false,
+   "program": "long_f26558d6fab6_14.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 555,
+   "stdout_sha256": "33137cc435ca1e82ca69b7405bc1047739f9975a4e70eae48d12368b7ae51962",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 14,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "c2c87bae"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_15.wprog"
+   },
+   "group": "long",
+   "intervals": 14,
+   "passed": false,
+   "program": "long_f26558d6fab6_15.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 555,
+   "stdout_sha256": "95cc0097099c3e013af59563f143cb04db0647e0e352e64616d8f2b0e55474b3",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 14,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "ded3953f"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_16.wprog"
+   },
+   "group": "long",
+   "intervals": 14,
+   "passed": false,
+   "program": "long_f26558d6fab6_16.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 555,
+   "stdout_sha256": "b7f47948afc8d7a4ccab20dd351440b38b2d3b5d51d31947e75143be5c93ad43",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 14,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "aa90127d"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_17.wprog"
+   },
+   "group": "long",
+   "intervals": 14,
+   "passed": false,
+   "program": "long_f26558d6fab6_17.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 555,
+   "stdout_sha256": "fd9da376ae02fc71c3f00ec136ae18eb604f5ea216e8cd402d7be297dfaf2fb5",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 14,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "d1473459"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_18.wprog"
+   },
+   "group": "long",
+   "intervals": 14,
+   "passed": false,
+   "program": "long_f26558d6fab6_18.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 555,
+   "stdout_sha256": "ba337739855b49e194bf5b7e916c8e3e9eeb89d87d447015bf755ccf772aab71",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 14,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "7eaf71a6"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_19.wprog"
+   },
+   "group": "long",
+   "intervals": 14,
+   "passed": false,
+   "program": "long_f26558d6fab6_19.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 555,
+   "stdout_sha256": "bc9a01d1dacce1dafe4ab848a3e83f43f6df66795cc9e74b7f90c9ca4adbb5ff",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "9946e5bb"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_20.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_20.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "d7a18aeff4d6e92fe223ed1fba690629d62f8b0370da41eaff5a900678891aaf",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "b3d523c0"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_21.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_21.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "aa3bc0b646d682e616e920a1627fca810da6fefebca1162c6c399c83dc34371b",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "48c6fcb6"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_22.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_22.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "56c23feaceaf3deeca0c3c459faf486f9353586e27fb2bff01cfc4a903aca645",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "58bbb2ac"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_23.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_23.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "cd3a4eb4c6507c5313d55c91d23108f0588eac3bfd31ecb61b8525e4a0597c31",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "9eaeb78c"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_24.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_24.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "dcc94a5b5120650bc2baa8ac856f05c8e9d4045ba924616ff85bed0b01dc7719",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "d2fc6c1b"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_25.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_25.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "8909dd7b50ef6a9989ee4803d92da797cb7308e41125352c1f6741ee4c6b9ce3",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "3b8f5cf5"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_26.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_26.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "73e65c08eeb47f9471c63d73b722d9a4d6698517f456ca772143dda3a9890c57",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "34d27efd"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_27.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_27.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "48248b77c8300754e868a58d2593a56313d58f54028e71bbc88fe10caad92b57",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "76b1a30f"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_28.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_28.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "d608b231eb19f4bb040cdac3fc6757136039736d6165decd7264f57372029d92",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "ff457a6c"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_29.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_29.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "c2f814cf8a8a18794b6385eb36e617951f39d835e2da19013dd42d71b1caa4d3",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "4e797042"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_30.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_30.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "d8b9d47b45fdd154886cfb008f4d23ae1b4207e855e39cb84b749d11183f0254",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "ccb6b87b"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_31.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_31.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "8cc5eaeb7565c55851b5c833f23753f86af8bdfbbdfe82710d392eddf0bce51f",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "66ad8d2c"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_32.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_32.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "3d849df9599e99e1ee51039da417c705b69b39e28c0438bf49d4bc910a8079b5",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "969d4e77"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_33.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_33.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "5148fec0d404ae158e6814618feec4274a12bde25800525ab3542c1208642aa1",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "9a4451e6"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_34.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_34.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "a61957fd3504800e64e9fd5a042c08a7dae7cc395b07f165be479ee8354a9c9d",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "851b86c0"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_35.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_35.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "19c39e7a7fceb7b547f2624cff272c95b7c12ba896b549a402522dd679165f32",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "4c17cb3b"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_36.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_36.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "ff16757e426253347f5e8cee72151b9bded5c0898efc081645c140f9c541e973",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "d5c7afd5"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_37.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_37.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "1712d51e44286323baa8085104c2eda3cc0ad52f95357314826e3617235450b2",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "5b5730b8"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_38.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_38.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "271b08fb708ed1db38af7252fd319052db69eff0e779f8448785820ca32eb361",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 16,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "4a6c7e29"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_39.wprog"
+   },
+   "group": "long",
+   "intervals": 16,
+   "passed": false,
+   "program": "long_f26558d6fab6_39.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 633,
+   "stdout_sha256": "61684eb4560892c23734f27ea20273cf76c49d62fd2fb25a5efee5557cffa518",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 18,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "dc4549b0"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_40.wprog"
+   },
+   "group": "long",
+   "intervals": 18,
+   "passed": false,
+   "program": "long_f26558d6fab6_40.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 711,
+   "stdout_sha256": "07e6a348d07c17b3d2f8924742fe4ca755adfb6ca7cdbafd325b8c17e169b34f",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 18,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "a88b0029"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_41.wprog"
+   },
+   "group": "long",
+   "intervals": 18,
+   "passed": false,
+   "program": "long_f26558d6fab6_41.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 711,
+   "stdout_sha256": "d5ba919310749e21016299583627bc2849471d549ee017fb0a67e8cfec6866b4",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 18,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "1183771e"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_42.wprog"
+   },
+   "group": "long",
+   "intervals": 18,
+   "passed": false,
+   "program": "long_f26558d6fab6_42.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 711,
+   "stdout_sha256": "79c8727609037e6e927e32fb10225ad421b4d02f97f04603db81b20b88b20da6",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 18,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "279a6e35"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_43.wprog"
+   },
+   "group": "long",
+   "intervals": 18,
+   "passed": false,
+   "program": "long_f26558d6fab6_43.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 711,
+   "stdout_sha256": "71d9ae72517ce26691b7f8b9eaf66fddbe7661b175fc0a5ae4c98f025d9b10a6",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 18,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "9f26d198"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_44.wprog"
+   },
+   "group": "long",
+   "intervals": 18,
+   "passed": false,
+   "program": "long_f26558d6fab6_44.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 711,
+   "stdout_sha256": "26d5be795d24e8eb4cc76c756c426bc78f4282e78f03758bb886cffe3dab9f57",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 18,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "529fcb06"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_45.wprog"
+   },
+   "group": "long",
+   "intervals": 18,
+   "passed": false,
+   "program": "long_f26558d6fab6_45.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 711,
+   "stdout_sha256": "244a780ba69712ccd7398bb39eea31497991e32b1aae1f5a796b4cb888dac74a",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 18,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "0b204a8b"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_46.wprog"
+   },
+   "group": "long",
+   "intervals": 18,
+   "passed": false,
+   "program": "long_f26558d6fab6_46.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 711,
+   "stdout_sha256": "a4f96fff80a850ba742dfd66f813c1f5a9e98426d980535cc130d360403b4407",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 18,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "1162b967"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_47.wprog"
+   },
+   "group": "long",
+   "intervals": 18,
+   "passed": false,
+   "program": "long_f26558d6fab6_47.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 711,
+   "stdout_sha256": "f3a10201fb917da8719f73cf2a2b455b899142aa88283f7f449fc3ba90409902",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 18,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "0ad25cb6"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_48.wprog"
+   },
+   "group": "long",
+   "intervals": 18,
+   "passed": false,
+   "program": "long_f26558d6fab6_48.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 711,
+   "stdout_sha256": "15582c03c2899293ba4af14caff4760b11652b76e2ac3ec651cb5e4b01893655",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 18,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "8e121d8d"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_49.wprog"
+   },
+   "group": "long",
+   "intervals": 18,
+   "passed": false,
+   "program": "long_f26558d6fab6_49.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 711,
+   "stdout_sha256": "dfcf750c4e1bc3a84bba459717a8bffd8a979b7495283e0cb8569284f5674d65",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 20,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "7ec8f9e6"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_50.wprog"
+   },
+   "group": "long",
+   "intervals": 20,
+   "passed": false,
+   "program": "long_f26558d6fab6_50.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 789,
+   "stdout_sha256": "616c374c3f6729fd46feb1179cdc4ebfaa468eefdb24713144810da9976aa589",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 20,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "11d6677e"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_51.wprog"
+   },
+   "group": "long",
+   "intervals": 20,
+   "passed": false,
+   "program": "long_f26558d6fab6_51.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 789,
+   "stdout_sha256": "262251d94a09d97984219af62ed3cdd627b74fac287f013238ef14666fe444ef",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 20,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "cd7a2e9f"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_52.wprog"
+   },
+   "group": "long",
+   "intervals": 20,
+   "passed": false,
+   "program": "long_f26558d6fab6_52.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 789,
+   "stdout_sha256": "d871afffb4520108d97783564af1219dad600b28a9e877ccb1e0fe52c5cde30a",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 20,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "fc6bfeec"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_53.wprog"
+   },
+   "group": "long",
+   "intervals": 20,
+   "passed": false,
+   "program": "long_f26558d6fab6_53.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 789,
+   "stdout_sha256": "e848d2b8c05fa7a395b8229f3dbd997368ecb0f03dbc13bdee13e2aa833dbb05",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 20,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "4078caf6"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_54.wprog"
+   },
+   "group": "long",
+   "intervals": 20,
+   "passed": false,
+   "program": "long_f26558d6fab6_54.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 789,
+   "stdout_sha256": "eb3eff026b0ec388a6c915281b003e89b4a16fd7115abde516455dc0f57c33e5",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 20,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "0aa8caef"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_55.wprog"
+   },
+   "group": "long",
+   "intervals": 20,
+   "passed": false,
+   "program": "long_f26558d6fab6_55.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 789,
+   "stdout_sha256": "d5d4a65b604f2016022b3512ed9d6b2b0ec320644bde1b642cdb0faa890623db",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 20,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "b09375fa"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_56.wprog"
+   },
+   "group": "long",
+   "intervals": 20,
+   "passed": false,
+   "program": "long_f26558d6fab6_56.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 789,
+   "stdout_sha256": "9b0597c24c289825a6b2d2b6f3ff21e8c25e4f951de0f2ce188778944d9097fd",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 20,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "15ef73d5"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_57.wprog"
+   },
+   "group": "long",
+   "intervals": 20,
+   "passed": false,
+   "program": "long_f26558d6fab6_57.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 789,
+   "stdout_sha256": "b1151b9eaf0efcacbb6f3bd85ccd846b40521fb855decb2bd281e34aa97786e2",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 20,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "c38cd373"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_58.wprog"
+   },
+   "group": "long",
+   "intervals": 20,
+   "passed": false,
+   "program": "long_f26558d6fab6_58.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 789,
+   "stdout_sha256": "8230ef91a5bc66cf4daf70bc0454c7866d93dafda681dba72b917efe6749b24d",
+   "within_one": 0
+  },
+  {
+   "correct_crc": 20,
+   "exact": 0,
+   "first_wrong_interval": {
+    "actual": [
+     1006,
+     "cf192d4e"
+    ],
+    "core": 0,
+    "expected": "[removed: hidden reference value]",
+    "index": 0,
+    "program": "long_f26558d6fab6_59.wprog"
+   },
+   "group": "long",
+   "intervals": 20,
+   "passed": false,
+   "program": "long_f26558d6fab6_59.wprog",
+   "run_error": null,
+   "status": "STATUS OK",
+   "stdout_bytes": 789,
+   "stdout_sha256": "639c386260fd3f642b88a015d6178b017c9577ba0f2998eda5a2198ec4cf5dab",
+   "within_one": 0
+  }
+ ],
+ "reward": 0.03333333333333333,
+ "run_status": "complete",
+ "simulator_sha256": "6400ba7374d496a8567c5907edc238eee481e12e7619597545c7a23e069eb1ee"
+}

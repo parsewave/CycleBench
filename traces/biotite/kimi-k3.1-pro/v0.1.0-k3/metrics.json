@@ -1,0 +1,32 @@
+{
+ "task": "sparse-matvec-gather-rtl-probe-vp",
+ "model": "moonshotai/kimi-k3.1-pro",
+ "label": "kimi-k3.1-pro",
+ "trial": 3,
+ "harness": "codex",
+ "reasoning_effort": "xhigh",
+ "web_tools": "off",
+ "reward": 0.0004166666666666667,
+ "rewards": {
+  "full_long": 0.0,
+  "gather_mshr_vb": 0.010416666666666666,
+  "group_g1": 0.0,
+  "group_g2": 0.0,
+  "group_g3": 0.010416666666666666,
+  "group_g4": 0.0,
+  "group_g5": 0.0,
+  "handin_built": 1.0,
+  "long": 0.0,
+  "long_programs": 60.0,
+  "long_strict_pass": 0.0,
+  "mac_iter": 0.0,
+  "programs": 88.0,
+  "reward": 0.0004166666666666667,
+  "skip_store_fwd": 0.0,
+  "upd_wbb_prefetch": 0.0
+ },
+ "session_end": "agent ended its turn",
+ "started_at": "2026-12-18T21:54:54.720755Z",
+ "agent_minutes": 26.0,
+ "scoring": "verifier of the session"
+}

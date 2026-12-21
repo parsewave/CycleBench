@@ -1,0 +1,105 @@
+{
+  "done": {
+    "digest_s0": "58dcef48",
+    "digest_s1": "6e4c3167",
+    "total_ops": 1920
+  },
+  "group": "full_long",
+  "intervals": [
+    {
+      "cycles": 698,
+      "digest_s0": "b8543687",
+      "digest_s1": "1269cd5e",
+      "index": 0
+    },
+    {
+      "cycles": 711,
+      "digest_s0": "e6ce4f4e",
+      "digest_s1": "471fbc09",
+      "index": 1
+    },
+    {
+      "cycles": 1061,
+      "digest_s0": "7b0651e7",
+      "digest_s1": "20f2259b",
+      "index": 2
+    },
+    {
+      "cycles": 1289,
+      "digest_s0": "56a116f1",
+      "digest_s1": "2d98a8c8",
+      "index": 3
+    },
+    {
+      "cycles": 1413,
+      "digest_s0": "f1777322",
+      "digest_s1": "6bbeb400",
+      "index": 4
+    },
+    {
+      "cycles": 2175,
+      "digest_s0": "ccfd8f4b",
+      "digest_s1": "7f0a5935",
+      "index": 5
+    },
+    {
+      "cycles": 1941,
+      "digest_s0": "fc0c49e6",
+      "digest_s1": "49b3f95d",
+      "index": 6
+    },
+    {
+      "cycles": 1496,
+      "digest_s0": "59b4bf95",
+      "digest_s1": "5bf84c56",
+      "index": 7
+    },
+    {
+      "cycles": 2905,
+      "digest_s0": "b3e15d11",
+      "digest_s1": "0e3ee2a3",
+      "index": 8
+    },
+    {
+      "cycles": 2999,
+      "digest_s0": "1277a7ac",
+      "digest_s1": "cedc9862",
+      "index": 9
+    },
+    {
+      "cycles": 2810,
+      "digest_s0": "4858dcef",
+      "digest_s1": "4c31676e",
+      "index": 10
+    },
+    {
+      "cycles": 2157,
+      "digest_s0": "6373bd21",
+      "digest_s1": "db930c59",
+      "index": 11
+    },
+    {
+      "cycles": 1315,
+      "digest_s0": "3bd21637",
+      "digest_s1": "c59db930",
+      "index": 12
+    },
+    {
+      "cycles": 1167,
+      "digest_s0": "0b1b9de9",
+      "digest_s1": "72618b3b",
+      "index": 13
+    },
+    {
+      "cycles": 943,
+      "digest_s0": "58dcef48",
+      "digest_s1": "6e4c3167",
+      "index": 14
+    }
+  ],
+  "mode": "normal",
+  "program": "s266322_full_long_59.spmv",
+  "program_sha256": "8c0fb26e452109944125543fa9eca1c7fa098abc9b902d44058d0430e99f49dd",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "a46c7255c8f0e89ffe7165d1d89025e46a4c9f86937eee59006513cd3b351ef9"
+}

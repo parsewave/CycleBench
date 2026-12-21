@@ -1,0 +1,93 @@
+{
+  "done": {
+    "digest_s0": "ed88a85b",
+    "digest_s1": "260efb7c",
+    "total_ops": 1664
+  },
+  "group": "full_long",
+  "intervals": [
+    {
+      "cycles": 604,
+      "digest_s0": "c75133c0",
+      "digest_s1": "94440f2a",
+      "index": 0
+    },
+    {
+      "cycles": 532,
+      "digest_s0": "0de0649f",
+      "digest_s1": "38a7076f",
+      "index": 1
+    },
+    {
+      "cycles": 1039,
+      "digest_s0": "69297433",
+      "digest_s1": "acebb757",
+      "index": 2
+    },
+    {
+      "cycles": 1227,
+      "digest_s0": "0cc7fbd0",
+      "digest_s1": "7de5f9aa",
+      "index": 3
+    },
+    {
+      "cycles": 1581,
+      "digest_s0": "36290a88",
+      "digest_s1": "8823ca10",
+      "index": 4
+    },
+    {
+      "cycles": 1882,
+      "digest_s0": "adbfff04",
+      "digest_s1": "a96b30f5",
+      "index": 5
+    },
+    {
+      "cycles": 1922,
+      "digest_s0": "f1c26d97",
+      "digest_s1": "bea5c8f2",
+      "index": 6
+    },
+    {
+      "cycles": 2426,
+      "digest_s0": "32323a3d",
+      "digest_s1": "0da6e6af",
+      "index": 7
+    },
+    {
+      "cycles": 3205,
+      "digest_s0": "6fb622a1",
+      "digest_s1": "83bedf09",
+      "index": 8
+    },
+    {
+      "cycles": 3035,
+      "digest_s0": "c4542df6",
+      "digest_s1": "f84c1df6",
+      "index": 9
+    },
+    {
+      "cycles": 1389,
+      "digest_s0": "42df6c45",
+      "digest_s1": "df6f84c1",
+      "index": 10
+    },
+    {
+      "cycles": 1359,
+      "digest_s0": "2a16fb62",
+      "digest_s1": "edf0983b",
+      "index": 11
+    },
+    {
+      "cycles": 943,
+      "digest_s0": "ed88a85b",
+      "digest_s1": "260efb7c",
+      "index": 12
+    }
+  ],
+  "mode": "normal",
+  "program": "s519216_full_long_55.spmv",
+  "program_sha256": "4480dd17ff133a9269699a87136d563ac079b2df6d29b122d79f735e0082061a",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "6d87dea7a56ca756325713ff812cee04fcf3e8ff37a11240f78f4851ccd9ae8e"
+}

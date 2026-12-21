@@ -1,0 +1,93 @@
+{
+  "done": {
+    "digest_s0": "ff3916f3",
+    "digest_s1": "a78ec0a6",
+    "total_ops": 1664
+  },
+  "group": "full_long",
+  "intervals": [
+    {
+      "cycles": 740,
+      "digest_s0": "1d35776d",
+      "digest_s1": "d47ccc79",
+      "index": 0
+    },
+    {
+      "cycles": 395,
+      "digest_s0": "b19aa06a",
+      "digest_s1": "b325f8a6",
+      "index": 1
+    },
+    {
+      "cycles": 1242,
+      "digest_s0": "5603e739",
+      "digest_s1": "2a3b9926",
+      "index": 2
+    },
+    {
+      "cycles": 1373,
+      "digest_s0": "f6cfe47d",
+      "digest_s1": "c5d98b39",
+      "index": 3
+    },
+    {
+      "cycles": 2220,
+      "digest_s0": "65fc11f4",
+      "digest_s1": "926689a9",
+      "index": 4
+    },
+    {
+      "cycles": 1299,
+      "digest_s0": "4388c3f1",
+      "digest_s1": "f6733299",
+      "index": 5
+    },
+    {
+      "cycles": 1808,
+      "digest_s0": "3444ef1d",
+      "digest_s1": "169124fa",
+      "index": 6
+    },
+    {
+      "cycles": 2790,
+      "digest_s0": "77bc5e07",
+      "digest_s1": "4f8b2ba6",
+      "index": 7
+    },
+    {
+      "cycles": 2395,
+      "digest_s0": "f9c8b79f",
+      "digest_s1": "d4f1d814",
+      "index": 8
+    },
+    {
+      "cycles": 2549,
+      "digest_s0": "3916f3ff",
+      "digest_s1": "a6a78ec0",
+      "index": 9
+    },
+    {
+      "cycles": 1513,
+      "digest_s0": "6f3ff391",
+      "digest_s1": "ec0a6a78",
+      "index": 10
+    },
+    {
+      "cycles": 1324,
+      "digest_s0": "8b79ff9c",
+      "digest_s1": "814d4f1d",
+      "index": 11
+    },
+    {
+      "cycles": 881,
+      "digest_s0": "ff3916f3",
+      "digest_s1": "a78ec0a6",
+      "index": 12
+    }
+  ],
+  "mode": "normal",
+  "program": "s519216_full_long_16.spmv",
+  "program_sha256": "fc3ad9915d36ae4c0a95b902108790155f60f250afa477f48fae28ee2f5ba60d",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "44c35d6a34668ec30fe156fb751b0bd47a41fc3b385a14ef7887711910ea2414"
+}

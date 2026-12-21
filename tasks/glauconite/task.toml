@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/app" }, { source = "/var/lib/rtlsim/evidence", service = "rtlsim" }]
+
+[metadata]
+name = "Three-core timing model"
+difficulty = "hard"
+category = "hardware"
+tags = ["systemc", "tlm", "timing-model"]
+scoring = "0.8 * long + 0.2 * mean(paid_groups) with 60 long programs and 6 groups of 4 programs scored by whole programs passed"
+
+[agent]
+timeout_sec = 10800
+network_mode = "no-network"
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 1800
+cpus = 4
+memory_mb = 8192
+
+[environment.env]
+PROBE_URL = "http://127.0.0.1:8790"
+PROBE_TOKEN = ""
+
+[environment.healthcheck]
+command = "python3 /app/probe.py --budget"
+interval_sec = 2
+retries = 30
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 1800
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 1800
+cpus = 4
+memory_mb = 4096

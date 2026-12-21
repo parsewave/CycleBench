@@ -1,0 +1,6 @@
+root agent idle; waiting for 1 background task(s) to finish
+Running the targeted diagnostic sweep on `test_diag` against all 287 probes (`RBUS_WCD=2` already shows `244/287` fixing `[219, 233, 238, 251, 257]` with 0 regressions); waiting for the remaining configs to finish.
+Waiting for the clean `test_rb2` RBUS arbitration & cooldown sweep (`task-983`) to finish — early results already show `fix=[125, 219, 233, 238, 244, 250, 256]`!
+Waiting for `task-1005` (`STREAM 1` comparison + `RBUS_WCD=1` sweep) to complete.
+Waiting for `task-1015` (`SPLIT_CAP` and `RBUS` walk-burst / cooldown sweep) to complete.
+Waiting for `task-1035` (`test_audit` sweep) to finish.

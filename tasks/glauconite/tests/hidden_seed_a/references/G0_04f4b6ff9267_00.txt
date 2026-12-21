@@ -1,0 +1,7 @@
+CKPT c=0 idx=0 dt=1564 digest=acf9f3d5
+CKPT c=0 idx=1 dt=1604 digest=4571e4c8
+CKPT c=1 idx=0 dt=1635 digest=5f028497
+CKPT c=1 idx=1 dt=1589 digest=e1ed54fb
+CKPT c=2 idx=0 dt=1649 digest=fde499e7
+CKPT c=2 idx=1 dt=1584 digest=302fe859
+DONE c0=3168 c1=3224 c2=3233 mem_crc=7de5ab74

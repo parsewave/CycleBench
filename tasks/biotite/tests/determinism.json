@@ -1,0 +1,16 @@
+{
+  "all_match": true,
+  "sets": {
+    "hidden_seed_a": {
+      "all_match": true,
+      "programs": 88,
+      "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2"
+    },
+    "hidden_seed_b": {
+      "all_match": true,
+      "programs": 88,
+      "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2"
+    }
+  },
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2"
+}

@@ -1,0 +1,63 @@
+{
+  "done": {
+    "digest_s0": "53259331",
+    "digest_s1": "cc906181",
+    "total_ops": 1024
+  },
+  "group": "upd_wbb_prefetch",
+  "intervals": [
+    {
+      "cycles": 976,
+      "digest_s0": "d45f0419",
+      "digest_s1": "939a334b",
+      "index": 0
+    },
+    {
+      "cycles": 434,
+      "digest_s0": "43885e96",
+      "digest_s1": "6baa94d2",
+      "index": 1
+    },
+    {
+      "cycles": 464,
+      "digest_s0": "22651377",
+      "digest_s1": "0c29b82f",
+      "index": 2
+    },
+    {
+      "cycles": 499,
+      "digest_s0": "05161f2c",
+      "digest_s1": "b64c6b8c",
+      "index": 3
+    },
+    {
+      "cycles": 483,
+      "digest_s0": "467224f2",
+      "digest_s1": "232be820",
+      "index": 4
+    },
+    {
+      "cycles": 1399,
+      "digest_s0": "a8edd767",
+      "digest_s1": "f8b9835a",
+      "index": 5
+    },
+    {
+      "cycles": 4337,
+      "digest_s0": "8394748e",
+      "digest_s1": "a6dac2f3",
+      "index": 6
+    },
+    {
+      "cycles": 4179,
+      "digest_s0": "53259331",
+      "digest_s1": "cc906181",
+      "index": 7
+    }
+  ],
+  "mode": "normal",
+  "program": "s519216_upd_wbb_prefetch_01.spmv",
+  "program_sha256": "d3e0fb343e11c4766cf96357227809720691f847c5d0c87a2b11462ec691df6b",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "a8387727b47f41ce15b60d68b8f80939866356c03136727fc671bae798272445"
+}

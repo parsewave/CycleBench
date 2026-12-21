@@ -1,0 +1,93 @@
+{
+  "done": {
+    "digest_s0": "9503544a",
+    "digest_s1": "75155860",
+    "total_ops": 1664
+  },
+  "group": "full_long",
+  "intervals": [
+    {
+      "cycles": 739,
+      "digest_s0": "32ddf3d6",
+      "digest_s1": "2068131d",
+      "index": 0
+    },
+    {
+      "cycles": 626,
+      "digest_s0": "2f10c0a6",
+      "digest_s1": "ed279f51",
+      "index": 1
+    },
+    {
+      "cycles": 895,
+      "digest_s0": "22c5f915",
+      "digest_s1": "1e388f27",
+      "index": 2
+    },
+    {
+      "cycles": 1657,
+      "digest_s0": "74cce92c",
+      "digest_s1": "d41580d3",
+      "index": 3
+    },
+    {
+      "cycles": 1763,
+      "digest_s0": "e8a8d200",
+      "digest_s1": "bfdd28e4",
+      "index": 4
+    },
+    {
+      "cycles": 1965,
+      "digest_s0": "473d429f",
+      "digest_s1": "d8e68ac7",
+      "index": 5
+    },
+    {
+      "cycles": 1707,
+      "digest_s0": "d38f8b38",
+      "digest_s1": "fbdea84e",
+      "index": 6
+    },
+    {
+      "cycles": 2429,
+      "digest_s0": "aa512d7b",
+      "digest_s1": "a57a202b",
+      "index": 7
+    },
+    {
+      "cycles": 2929,
+      "digest_s0": "0d512a54",
+      "digest_s1": "181d4556",
+      "index": 8
+    },
+    {
+      "cycles": 3102,
+      "digest_s0": "9503544a",
+      "digest_s1": "75155860",
+      "index": 9
+    },
+    {
+      "cycles": 1772,
+      "digest_s0": "952a06a8",
+      "digest_s1": "8aac303a",
+      "index": 10
+    },
+    {
+      "cycles": 1524,
+      "digest_s0": "44a95035",
+      "digest_s1": "55860751",
+      "index": 11
+    },
+    {
+      "cycles": 1196,
+      "digest_s0": "9503544a",
+      "digest_s1": "75155860",
+      "index": 12
+    }
+  ],
+  "mode": "normal",
+  "program": "s519216_full_long_29.spmv",
+  "program_sha256": "a4379d24a4e994cbc282b8f051dec80355e4cfa2b5088b14550a7464d76feeb8",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "936b74e85c170d32b21712be83cf3e2397dcf96d3bf3e0cc78e20dd3533faad7"
+}

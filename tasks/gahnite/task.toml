@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/app" }, { source = "/var/lib/rtlsim/evidence", service = "rtlsim" }]
+
+[metadata]
+name = "dual-stream-texture-model"
+description = "Build a cycle-exact SystemC and TLM-2.0 model of two shader streams sharing a virtual texture sampler."
+keywords = ["systemc", "tlm", "graphics", "texture-filtering"]
+difficulty = "hard"
+category = "hardware"
+scoring = "0.8 * (long_passed / 60) + 0.2 * mean(paid_groups), six groups of four programs each, 84 programs total"
+
+[agent]
+timeout_sec = 10800
+network_mode = "no-network"
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 1800.0
+cpus = 4
+memory_mb = 8192
+
+[environment.env]
+PROBE_URL = "http://127.0.0.1:8790"
+PROBE_TOKEN = ""
+
+[environment.healthcheck]
+command = "python3 /app/probe.py --budget"
+interval_sec = 2
+retries = 30
+
+[verifier]
+timeout_sec = 4800.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 1800.0
+cpus = 4
+memory_mb = 4096

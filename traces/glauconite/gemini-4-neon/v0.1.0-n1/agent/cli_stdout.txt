@@ -1,0 +1,14 @@
+root agent idle; waiting for 1 background task(s) to finish
+Waiting for the divider model search script to complete.
+I'm running a quick batch of tests on `#357` and `#361` to isolate the `MSG_WB` priority/conflict rule against all 358 saved probes. Waiting for the results now.
+`#357` and `#361` are now fixed (352/358 exact). I'm running a sweep of `MSG_LRW_REG` arbitration rules in `pending[8]` — the first variant already matched `#329` and `#330` exactly. Waiting for the rest of the sweep to complete.
+Testing eligible-only deficit tracking variants across all 358 probes now (`t3_b1_noblk_noarb` already brought us to 355/358 exact). Waiting for the sweep to finish.
+Fast `SCW_FAIL` (not occupying a `DirMissRec`) just jumped us to **359/363 exact** — fixing `#330`, `#331`, `#332`, `#363`, and `#365`! I'm sweeping the last few variants for `#362`, `#364`, `#366`, and `#287` now. Waiting for the results.
+Testing `h1`–`h5` (opportunistic scrub gating and `SCW_FAIL` blocking/send timing) across all 363 probes now. Waiting for results.
+Testing opportunistic scrub gating variants (`s1`–`s5`) across all 363 probes — `s1` already confirmed `#366` snaps to exact when scrub can run during `REC_WAIT_PEERS`. Waiting for `s2`–`s5` results.
+`s3_allow_wait_peers` just hit **360/363 exact** (fixing `#366` with zero regressions across all 360 other probes!). Waiting for the rest of `task-660` to finish, then I'll inspect the 1-tick offset on `#362`/`#364`.
+Testing contested-arbitration deficit update rules (`d1`–`d6`) across all 363 probes now. Waiting for the results.
+`d3_elig_contested_dec` just jumped us to **362/363 exact** — only `#287` (`K=20`) remains! I noticed `T305/T354/T435/T484` in `#287` sit right on the `age >= 16` dynamic promotion boundary, so I'm sweeping the promotion threshold (`8..32`) against `#287` now. Waiting for results.
+`age >= 18` just matched **all three cores' Checkpoint 0 digests** on `#287` (`ca81dd0b`, `a1d49ac1`, `a1d49ac1`) with all three `dt` values off by an exact `-3, -3, -3` (one scrub), while staying at 362/363! Waiting for the `idle4` check in `task-678` to finish.
+I bisected `#287` with `K=6, 8, 10, 13` (`#367–#370`) — `K=6` immediately isolated a `-1` at `T366` where `C0 GETS` beat `C1 LRW_REG` on the fabric (`cur_was=3`). I'm testing 9 fabric cursor variants (`f1`–`f9`) against `#367` and `#287` now. Waiting for results.
+`#383` (`u1_c0_delay3`) and `#384` (`u2_c1_mid0`) immediately isolated the exact promotion threshold and deficit decay behavior — the first combination already hit `#383` (`551, 475, 511`) exact. Waiting for all 12 combinations in `task-718` to finish.

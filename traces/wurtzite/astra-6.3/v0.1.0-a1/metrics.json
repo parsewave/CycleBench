@@ -1,0 +1,17 @@
+{
+ "task": "ddr5-rfm-dualcore-rtl-probe-vp",
+ "model": "gpt-6.3-astra",
+ "label": "astra-6.3",
+ "trial": 1,
+ "harness": "codex",
+ "reasoning_effort": "xhigh",
+ "web_tools": "off",
+ "reward": 0.0,
+ "rewards": {
+  "reward": 0.0
+ },
+ "session_end": "agent ended its turn",
+ "started_at": "2026-12-19T23:33:30.973986Z",
+ "agent_minutes": 43.4,
+ "scoring": "verifier of the session"
+}

@@ -1,0 +1,93 @@
+{
+  "done": {
+    "digest_s0": "230dbd7b",
+    "digest_s1": "d43ee8e4",
+    "total_ops": 1664
+  },
+  "group": "full_long",
+  "intervals": [
+    {
+      "cycles": 626,
+      "digest_s0": "8230098b",
+      "digest_s1": "25dc24f1",
+      "index": 0
+    },
+    {
+      "cycles": 534,
+      "digest_s0": "4d6b5115",
+      "digest_s1": "24c603dc",
+      "index": 1
+    },
+    {
+      "cycles": 1351,
+      "digest_s0": "4c822bb5",
+      "digest_s1": "fe8e9c3d",
+      "index": 2
+    },
+    {
+      "cycles": 1898,
+      "digest_s0": "d26764f4",
+      "digest_s1": "088bb4f6",
+      "index": 3
+    },
+    {
+      "cycles": 1444,
+      "digest_s0": "3be13bbe",
+      "digest_s1": "b87ba0aa",
+      "index": 4
+    },
+    {
+      "cycles": 2014,
+      "digest_s0": "50c827a2",
+      "digest_s1": "1dfa7e00",
+      "index": 5
+    },
+    {
+      "cycles": 2376,
+      "digest_s0": "eecd2641",
+      "digest_s1": "8aa0dd2c",
+      "index": 6
+    },
+    {
+      "cycles": 2861,
+      "digest_s0": "ce89a0d8",
+      "digest_s1": "b1555f09",
+      "index": 7
+    },
+    {
+      "cycles": 2553,
+      "digest_s0": "debd9186",
+      "digest_s1": "d1c9a87d",
+      "index": 8
+    },
+    {
+      "cycles": 3332,
+      "digest_s0": "86debd91",
+      "digest_s1": "c9a87dd1",
+      "index": 9
+    },
+    {
+      "cycles": 1593,
+      "digest_s0": "d9186deb",
+      "digest_s1": "87dd1c9a",
+      "index": 10
+    },
+    {
+      "cycles": 1270,
+      "digest_s0": "f6461b7a",
+      "digest_s1": "1f74726a",
+      "index": 11
+    },
+    {
+      "cycles": 979,
+      "digest_s0": "230dbd7b",
+      "digest_s1": "d43ee8e4",
+      "index": 12
+    }
+  ],
+  "mode": "normal",
+  "program": "s519216_full_long_42.spmv",
+  "program_sha256": "9fd4a8274ebc29b04c84d343dade9c632952c62b9fc7930af63021bf41993fef",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "2cc1e6ed44374df0a5f69766d1153cf270960afc5706993cbf796354171c5345"
+}

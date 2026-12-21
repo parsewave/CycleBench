@@ -1,0 +1,111 @@
+{
+  "done": {
+    "digest_s0": "91530620",
+    "digest_s1": "e1878cae",
+    "total_ops": 2048
+  },
+  "group": "full_long",
+  "intervals": [
+    {
+      "cycles": 752,
+      "digest_s0": "3ab4c943",
+      "digest_s1": "219b4511",
+      "index": 0
+    },
+    {
+      "cycles": 501,
+      "digest_s0": "ba5e16c1",
+      "digest_s1": "64928730",
+      "index": 1
+    },
+    {
+      "cycles": 1563,
+      "digest_s0": "29cf30ff",
+      "digest_s1": "b7fe389a",
+      "index": 2
+    },
+    {
+      "cycles": 1434,
+      "digest_s0": "6d5ceb22",
+      "digest_s1": "36d5f031",
+      "index": 3
+    },
+    {
+      "cycles": 1365,
+      "digest_s0": "88a484e5",
+      "digest_s1": "6a83ff6e",
+      "index": 4
+    },
+    {
+      "cycles": 2083,
+      "digest_s0": "513a09d0",
+      "digest_s1": "67dbab0b",
+      "index": 5
+    },
+    {
+      "cycles": 1773,
+      "digest_s0": "7e031009",
+      "digest_s1": "e9951912",
+      "index": 6
+    },
+    {
+      "cycles": 2051,
+      "digest_s0": "19d78a13",
+      "digest_s1": "050bd0eb",
+      "index": 7
+    },
+    {
+      "cycles": 2422,
+      "digest_s0": "690a8643",
+      "digest_s1": "972fa842",
+      "index": 8
+    },
+    {
+      "cycles": 2676,
+      "digest_s0": "3c2dd7a8",
+      "digest_s1": "a707cda5",
+      "index": 9
+    },
+    {
+      "cycles": 2996,
+      "digest_s0": "a9831048",
+      "digest_s1": "5dc30f19",
+      "index": 10
+    },
+    {
+      "cycles": 2877,
+      "digest_s0": "0c4122a6",
+      "digest_s1": "c65770c3",
+      "index": 11
+    },
+    {
+      "cycles": 1509,
+      "digest_s0": "a9831048",
+      "digest_s1": "5dc30f19",
+      "index": 12
+    },
+    {
+      "cycles": 1283,
+      "digest_s0": "30620915",
+      "digest_s1": "caee1878",
+      "index": 13
+    },
+    {
+      "cycles": 1302,
+      "digest_s0": "0c4122a6",
+      "digest_s1": "c65770c3",
+      "index": 14
+    },
+    {
+      "cycles": 1299,
+      "digest_s0": "91530620",
+      "digest_s1": "e1878cae",
+      "index": 15
+    }
+  ],
+  "mode": "normal",
+  "program": "s266322_full_long_09.spmv",
+  "program_sha256": "dded7c3b94caa66387d4aa0c5b44d7a20ca60f32949a46d190b33df0c4a13fe7",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "1913abd0d8b242d4017b0ea3fdbe826e14a0d0a3d2605d7370a6e40e0c2b2176"
+}

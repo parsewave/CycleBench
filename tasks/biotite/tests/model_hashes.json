@@ -1,0 +1,10 @@
+{
+  "files": {
+    "build.sh": "28343522574cb85569e2fe84aff85544096102ccc4ec722a6a0d1c44d7fa9c94",
+    "build/device_vp": "8cdec747085c5af1795393a3b4b819bb63385dc5ecb43a5bb463e090b24643c0",
+    "device_vp.cpp": "b4c571aabfb415afc2dd6355cfc67b57032335c2ce5c83253e79a9bd50785a6c",
+    "device_vp.h": "a0e3437985f89c992333a184f26423fea548edf79b444cca9ea26b15dcc4fc2c",
+    "harness/main.cpp": "cf67e642d291a59cf8b2a18d4ed99241a8e2cc5f77369f0b40e0e2edaa50edfd"
+  },
+  "role": "independent_reference_vp"
+}

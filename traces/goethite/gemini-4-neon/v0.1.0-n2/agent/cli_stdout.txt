@@ -1,0 +1,9 @@
+Checking the evaluation results of the updated tile read-port round-robin order (`idx -> act -> wt`) against the saved probes.
+Testing the ready/valid hold latch on the tile shared read port and the shared-victim fallback cycle on all saved probes.
+root agent idle; waiting for 1 background task(s) to finish
+Waiting for `exp16_acc_crack.py` to finish running the surgical ACC probes.
+Waiting for the ACC bank arbitration variant sweep (`test_acc_arb.py`) to finish.
+Waiting for the Section 7 parameter sweep to complete.
+Waiting for the remaining `pending_drain_mask` / `acc_skid` checks to finish.
+Waiting for the `vl=0/1` sweep (`b2b=0`, `pdm_clear=7c`) to finish.
+Waiting for the `mir2` sweep to finish.

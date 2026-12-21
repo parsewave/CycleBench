@@ -1,0 +1,99 @@
+{
+  "done": {
+    "digest_s0": "e31aa011",
+    "digest_s1": "822a93f3",
+    "total_ops": 1792
+  },
+  "group": "full_long",
+  "intervals": [
+    {
+      "cycles": 632,
+      "digest_s0": "ef8dd5bb",
+      "digest_s1": "1ea9b89e",
+      "index": 0
+    },
+    {
+      "cycles": 1038,
+      "digest_s0": "06853c12",
+      "digest_s1": "ee69f049",
+      "index": 1
+    },
+    {
+      "cycles": 935,
+      "digest_s0": "0a8fa8d5",
+      "digest_s1": "446a910a",
+      "index": 2
+    },
+    {
+      "cycles": 1243,
+      "digest_s0": "3f3eeb9e",
+      "digest_s1": "64f5d01e",
+      "index": 3
+    },
+    {
+      "cycles": 1340,
+      "digest_s0": "3d3f95e0",
+      "digest_s1": "4fc76a97",
+      "index": 4
+    },
+    {
+      "cycles": 1886,
+      "digest_s0": "074ebf0c",
+      "digest_s1": "61f8aa07",
+      "index": 5
+    },
+    {
+      "cycles": 1412,
+      "digest_s0": "76d9b955",
+      "digest_s1": "73b002b6",
+      "index": 6
+    },
+    {
+      "cycles": 2357,
+      "digest_s0": "a9e0f133",
+      "digest_s1": "dfa406e2",
+      "index": 7
+    },
+    {
+      "cycles": 2889,
+      "digest_s0": "9a615508",
+      "digest_s1": "36f63134",
+      "index": 8
+    },
+    {
+      "cycles": 3128,
+      "digest_s0": "4023c635",
+      "digest_s1": "49f9c115",
+      "index": 9
+    },
+    {
+      "cycles": 2537,
+      "digest_s0": "0478c6a8",
+      "digest_s1": "aa4fce08",
+      "index": 10
+    },
+    {
+      "cycles": 1566,
+      "digest_s0": "8f18d500",
+      "digest_s1": "45527e70",
+      "index": 11
+    },
+    {
+      "cycles": 1143,
+      "digest_s0": "f18d5008",
+      "digest_s1": "045527e7",
+      "index": 12
+    },
+    {
+      "cycles": 869,
+      "digest_s0": "e31aa011",
+      "digest_s1": "822a93f3",
+      "index": 13
+    }
+  ],
+  "mode": "normal",
+  "program": "s519216_full_long_57.spmv",
+  "program_sha256": "226e217fcd989488107319601cde0a2e807832b473e02ded2e3cbd23363ffb56",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "9da820a8a676067d272ec5cfcebe3fd8c25d9a49c0effc2b12a255cf11591bcf"
+}

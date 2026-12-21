@@ -1,0 +1,17 @@
+{
+ "task": "zero-skip-conv-probe-vp",
+ "model": "gpt-6.3-astra",
+ "label": "astra-6.3",
+ "trial": 2,
+ "harness": "codex",
+ "reasoning_effort": "xhigh",
+ "web_tools": "off",
+ "reward": 0.0,
+ "rewards": {
+  "reward": 0.0
+ },
+ "session_end": "agent ended its turn",
+ "started_at": "2026-12-20T00:27:37.432797Z",
+ "agent_minutes": 50.9,
+ "scoring": "verifier of the session"
+}

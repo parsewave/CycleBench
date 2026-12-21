@@ -1,0 +1,74 @@
+task,model,session,score,minutes,trace
+BIOTITE,Astra 6.3,v0.1.0-a1,0.0450,37.6,traces/biotite/astra-6.3/v0.1.0-a1
+BIOTITE,Astra 6.3,v0.1.0-a2,0.0617,26.8,traces/biotite/astra-6.3/v0.1.0-a2
+BIOTITE,Astra 6.3,v0.1.0-a3,0.0600,45.4,traces/biotite/astra-6.3/v0.1.0-a3
+BIOTITE,DeepSeek V4 Pro,v0.1.0-d1,0.0200,36.0,traces/biotite/deepseek-v4-pro/v0.1.0-d1
+BIOTITE,DeepSeek V4 Pro,v0.1.0-d2,0.0000,33.3,traces/biotite/deepseek-v4-pro/v0.1.0-d2
+BIOTITE,DeepSeek V4 Pro,v0.1.0-d3,0.0200,35.1,traces/biotite/deepseek-v4-pro/v0.1.0-d3
+BIOTITE,Claude Fable 5.2,v0.1.0-f2,0.0600,180.1,traces/biotite/fable-5.2/v0.1.0-f2
+BIOTITE,Claude Fable 5.2,v0.1.0-f3,0.0600,180.1,traces/biotite/fable-5.2/v0.1.0-f3
+BIOTITE,Gemini 4 Hydrogen,v0.1.0-h2,0.0600,180.1,traces/biotite/gemini-4-hydrogen/v0.1.0-h2
+BIOTITE,Gemini 4 Neon,v0.1.0-n2,0.0600,180.1,traces/biotite/gemini-4-neon/v0.1.0-n2
+BIOTITE,Gemini 4 Neon,v0.1.0-n3,0.0600,180.1,traces/biotite/gemini-4-neon/v0.1.0-n3
+BIOTITE,Kimi K3.1 Pro,v0.1.0-k1,0.0400,85.3,traces/biotite/kimi-k3.1-pro/v0.1.0-k1
+BIOTITE,Kimi K3.1 Pro,v0.1.0-k2,0.0600,28.7,traces/biotite/kimi-k3.1-pro/v0.1.0-k2
+BIOTITE,Kimi K3.1 Pro,v0.1.0-k3,0.0004,26.0,traces/biotite/kimi-k3.1-pro/v0.1.0-k3
+BIOTITE,Muse,v0.1.0-m1,0.0605,180.1,traces/biotite/muse/v0.1.0-m1
+BIOTITE,Muse,v0.1.0-m2,0.0600,180.1,traces/biotite/muse/v0.1.0-m2
+BIOTITE,Muse,v0.1.0-m3,0.0000,180.1,traces/biotite/muse/v0.1.0-m3
+GAHNITE,Astra 6.3,v0.1.0-a1,0.0333,57.7,traces/gahnite/astra-6.3/v0.1.0-a1
+GAHNITE,Astra 6.3,v0.1.0-a2,0.0333,79.3,traces/gahnite/astra-6.3/v0.1.0-a2
+GAHNITE,Astra 6.3,v0.1.0-a3,0.0333,39.8,traces/gahnite/astra-6.3/v0.1.0-a3
+GAHNITE,DeepSeek V4 Pro,v0.1.0-d1,0.0000,180.1,traces/gahnite/deepseek-v4-pro/v0.1.0-d1
+GAHNITE,DeepSeek V4 Pro,v0.1.0-d2,0.0000,92.0,traces/gahnite/deepseek-v4-pro/v0.1.0-d2
+GAHNITE,Gemini 4 Hydrogen,v0.1.0-h1,0.0000,180.1,traces/gahnite/gemini-4-hydrogen/v0.1.0-h1
+GAHNITE,Gemini 4 Hydrogen,v0.1.0-h2,0.0000,180.1,traces/gahnite/gemini-4-hydrogen/v0.1.0-h2
+GAHNITE,Gemini 4 Hydrogen,v0.1.0-h3,0.0250,180.1,traces/gahnite/gemini-4-hydrogen/v0.1.0-h3
+GAHNITE,Gemini 4 Neon,v0.1.0-n1,0.0167,180.1,traces/gahnite/gemini-4-neon/v0.1.0-n1
+GAHNITE,Gemini 4 Neon,v0.1.0-n2,0.0167,180.1,traces/gahnite/gemini-4-neon/v0.1.0-n2
+GAHNITE,Gemini 4 Neon,v0.1.0-n3,0.0167,180.1,traces/gahnite/gemini-4-neon/v0.1.0-n3
+GAHNITE,Kimi K3.1 Pro,v0.1.0-k1,0.0000,149.8,traces/gahnite/kimi-k3.1-pro/v0.1.0-k1
+GAHNITE,Kimi K3.1 Pro,v0.1.0-k2,0.0000,29.3,traces/gahnite/kimi-k3.1-pro/v0.1.0-k2
+GAHNITE,Muse,v0.1.0-m1,0.0000,77.7,traces/gahnite/muse/v0.1.0-m1
+GAHNITE,Muse,v0.1.0-m3,0.0083,123.2,traces/gahnite/muse/v0.1.0-m3
+GLAUCONITE,Astra 6.3,v0.1.0-a1,0.0000,62.0,traces/glauconite/astra-6.3/v0.1.0-a1
+GLAUCONITE,Astra 6.3,v0.1.0-a2,0.0333,39.8,traces/glauconite/astra-6.3/v0.1.0-a2
+GLAUCONITE,Astra 6.3,v0.1.0-a3,0.0000,58.6,traces/glauconite/astra-6.3/v0.1.0-a3
+GLAUCONITE,DeepSeek V4 Pro,v0.1.0-d1,0.0000,65.3,traces/glauconite/deepseek-v4-pro/v0.1.0-d1
+GLAUCONITE,Gemini 4 Hydrogen,v0.1.0-h1,0.0333,180.1,traces/glauconite/gemini-4-hydrogen/v0.1.0-h1
+GLAUCONITE,Gemini 4 Neon,v0.1.0-n1,0.0333,180.1,traces/glauconite/gemini-4-neon/v0.1.0-n1
+GLAUCONITE,Gemini 4 Neon,v0.1.0-n2,0.0333,180.1,traces/glauconite/gemini-4-neon/v0.1.0-n2
+GLAUCONITE,Gemini 4 Neon,v0.1.0-n3,0.0333,180.1,traces/glauconite/gemini-4-neon/v0.1.0-n3
+GLAUCONITE,Muse,v0.1.0-m1,0.0000,180.1,traces/glauconite/muse/v0.1.0-m1
+GLAUCONITE,Muse,v0.1.0-m2,0.0333,133.0,traces/glauconite/muse/v0.1.0-m2
+GLAUCONITE,Muse,v0.1.0-m3,0.0333,141.1,traces/glauconite/muse/v0.1.0-m3
+GOETHITE,Astra 6.3,v0.1.0-a1,0.0250,28.3,traces/goethite/astra-6.3/v0.1.0-a1
+GOETHITE,Astra 6.3,v0.1.0-a2,0.0000,50.9,traces/goethite/astra-6.3/v0.1.0-a2
+GOETHITE,Astra 6.3,v0.1.0-a3,0.0333,163.1,traces/goethite/astra-6.3/v0.1.0-a3
+GOETHITE,DeepSeek V4 Pro,v0.1.0-d1,0.0000,31.1,traces/goethite/deepseek-v4-pro/v0.1.0-d1
+GOETHITE,DeepSeek V4 Pro,v0.1.0-d2,0.0000,180.1,traces/goethite/deepseek-v4-pro/v0.1.0-d2
+GOETHITE,DeepSeek V4 Pro,v0.1.0-d3,0.0000,26.6,traces/goethite/deepseek-v4-pro/v0.1.0-d3
+GOETHITE,Gemini 4 Hydrogen,v0.1.0-h2,0.0000,180.1,traces/goethite/gemini-4-hydrogen/v0.1.0-h2
+GOETHITE,Gemini 4 Hydrogen,v0.1.0-h3,0.0000,180.1,traces/goethite/gemini-4-hydrogen/v0.1.0-h3
+GOETHITE,Gemini 4 Neon,v0.1.0-n1,0.0333,180.1,traces/goethite/gemini-4-neon/v0.1.0-n1
+GOETHITE,Gemini 4 Neon,v0.1.0-n2,0.0333,180.1,traces/goethite/gemini-4-neon/v0.1.0-n2
+GOETHITE,Kimi K3.1 Pro,v0.1.0-k1,0.0083,28.6,traces/goethite/kimi-k3.1-pro/v0.1.0-k1
+GOETHITE,Kimi K3.1 Pro,v0.1.0-k2,0.0000,17.5,traces/goethite/kimi-k3.1-pro/v0.1.0-k2
+GOETHITE,Kimi K3.1 Pro,v0.1.0-k3,0.0083,20.0,traces/goethite/kimi-k3.1-pro/v0.1.0-k3
+GOETHITE,Muse,v0.1.0-m1,0.0000,165.1,traces/goethite/muse/v0.1.0-m1
+GOETHITE,Muse,v0.1.0-m3,0.0250,180.1,traces/goethite/muse/v0.1.0-m3
+WURTZITE,Astra 6.3,v0.1.0-a1,0.0000,43.4,traces/wurtzite/astra-6.3/v0.1.0-a1
+WURTZITE,Astra 6.3,v0.1.0-a2,0.0333,30.0,traces/wurtzite/astra-6.3/v0.1.0-a2
+WURTZITE,Astra 6.3,v0.1.0-a3,0.0333,67.2,traces/wurtzite/astra-6.3/v0.1.0-a3
+WURTZITE,DeepSeek V4 Pro,v0.1.0-d1,0.0000,36.3,traces/wurtzite/deepseek-v4-pro/v0.1.0-d1
+WURTZITE,Gemini 4 Hydrogen,v0.1.0-h1,0.0333,180.1,traces/wurtzite/gemini-4-hydrogen/v0.1.0-h1
+WURTZITE,Gemini 4 Hydrogen,v0.1.0-h2,0.0333,180.1,traces/wurtzite/gemini-4-hydrogen/v0.1.0-h2
+WURTZITE,Gemini 4 Neon,v0.1.0-n1,0.0833,180.1,traces/wurtzite/gemini-4-neon/v0.1.0-n1
+WURTZITE,Gemini 4 Neon,v0.1.0-n2,0.1600,180.1,traces/wurtzite/gemini-4-neon/v0.1.0-n2
+WURTZITE,Gemini 4 Neon,v0.1.0-n3,0.1850,180.1,traces/wurtzite/gemini-4-neon/v0.1.0-n3
+WURTZITE,Kimi K3.1 Pro,v0.1.0-k1,0.0333,109.3,traces/wurtzite/kimi-k3.1-pro/v0.1.0-k1
+WURTZITE,Kimi K3.1 Pro,v0.1.0-k2,0.0333,17.0,traces/wurtzite/kimi-k3.1-pro/v0.1.0-k2
+WURTZITE,Kimi K3.1 Pro,v0.1.0-k3,0.0333,80.6,traces/wurtzite/kimi-k3.1-pro/v0.1.0-k3
+WURTZITE,Muse,v0.1.0-m1,0.0000,180.1,traces/wurtzite/muse/v0.1.0-m1
+WURTZITE,Muse,v0.1.0-m2,0.0333,92.8,traces/wurtzite/muse/v0.1.0-m2
+WURTZITE,Muse,v0.1.0-m3,0.0333,81.6,traces/wurtzite/muse/v0.1.0-m3

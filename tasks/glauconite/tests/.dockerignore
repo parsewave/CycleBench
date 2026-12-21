@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!test.sh
+!build.sh
+!score.py
+!harness
+!harness/main.cpp
+!device_vp
+!hidden_seed_a
+!hidden_seed_a/**

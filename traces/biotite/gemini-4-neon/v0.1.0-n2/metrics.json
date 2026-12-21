@@ -1,0 +1,32 @@
+{
+ "task": "sparse-matvec-gather-rtl-probe-vp",
+ "model": "google/gemini-4-neon",
+ "label": "gemini-4-neon",
+ "trial": 2,
+ "harness": "antigravity-cli (agy), Gateway Gemini gateway",
+ "reasoning_effort": "xhigh",
+ "web_tools": "off",
+ "reward": 0.06,
+ "rewards": {
+  "full_long": 0.0,
+  "gather_mshr_vb": 0.0,
+  "group_g1": 1.0,
+  "group_g2": 0.5,
+  "group_g3": 0.0,
+  "group_g4": 0.0,
+  "group_g5": 0.0,
+  "handin_built": 1.0,
+  "long": 0.0,
+  "long_programs": 60.0,
+  "long_strict_pass": 0.0,
+  "mac_iter": 1.0,
+  "programs": 88.0,
+  "reward": 0.06,
+  "skip_store_fwd": 0.5,
+  "upd_wbb_prefetch": 0.0
+ },
+ "session_end": "AgentTimeoutError",
+ "started_at": "2026-12-20T11:16:57.827948Z",
+ "agent_minutes": 180.1,
+ "scoring": "verifier of the session"
+}

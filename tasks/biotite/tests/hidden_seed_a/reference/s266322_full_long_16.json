@@ -1,0 +1,93 @@
+{
+  "done": {
+    "digest_s0": "684ce5d5",
+    "digest_s1": "647c76dc",
+    "total_ops": 1664
+  },
+  "group": "full_long",
+  "intervals": [
+    {
+      "cycles": 831,
+      "digest_s0": "3b8c73d1",
+      "digest_s1": "42d01ab3",
+      "index": 0
+    },
+    {
+      "cycles": 386,
+      "digest_s0": "4bf960ef",
+      "digest_s1": "1a77d1a5",
+      "index": 1
+    },
+    {
+      "cycles": 1177,
+      "digest_s0": "f31527bc",
+      "digest_s1": "4a4cb6a8",
+      "index": 2
+    },
+    {
+      "cycles": 1527,
+      "digest_s0": "1fff7d24",
+      "digest_s1": "e2ac778c",
+      "index": 3
+    },
+    {
+      "cycles": 2115,
+      "digest_s0": "e352e3fe",
+      "digest_s1": "2d860323",
+      "index": 4
+    },
+    {
+      "cycles": 1289,
+      "digest_s0": "4904fa3d",
+      "digest_s1": "57de9ba5",
+      "index": 5
+    },
+    {
+      "cycles": 1834,
+      "digest_s0": "6f470cfb",
+      "digest_s1": "abf7a4e6",
+      "index": 6
+    },
+    {
+      "cycles": 2546,
+      "digest_s0": "c17c10bb",
+      "digest_s1": "3226d756",
+      "index": 7
+    },
+    {
+      "cycles": 2822,
+      "digest_s0": "72eab426",
+      "digest_s1": "edb8c8f8",
+      "index": 8
+    },
+    {
+      "cycles": 2331,
+      "digest_s0": "5a133975",
+      "digest_s1": "91f1db71",
+      "index": 9
+    },
+    {
+      "cycles": 1303,
+      "digest_s0": "5d5684ce",
+      "digest_s1": "c76dc647",
+      "index": 10
+    },
+    {
+      "cycles": 1365,
+      "digest_s0": "5d5684ce",
+      "digest_s1": "c76dc647",
+      "index": 11
+    },
+    {
+      "cycles": 868,
+      "digest_s0": "684ce5d5",
+      "digest_s1": "647c76dc",
+      "index": 12
+    }
+  ],
+  "mode": "normal",
+  "program": "s266322_full_long_16.spmv",
+  "program_sha256": "6fdd316f19d2ad4b430faa60c9066deac0d7f7c77563bee2f4b79d4a1f82ef3b",
+  "simulator_sha256": "adc7aed09bdaeeebf49d627d94c6b4a14dda1418ad6fa135191a4c5bff0853b2",
+  "stdout_sha256": "62dbf97ddd496797f3e376f2209b8a2c4e480558276b50b63b16942354cc4e2d"
+}

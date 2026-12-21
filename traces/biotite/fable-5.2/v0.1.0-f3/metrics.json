@@ -1,0 +1,32 @@
+{
+ "task": "sparse-matvec-gather-rtl-probe-vp",
+ "model": "anthropic/claude-fable-5.2",
+ "label": "fable-5.2",
+ "trial": 3,
+ "harness": "claude-code",
+ "reasoning_effort": "xhigh",
+ "web_tools": "off",
+ "reward": 0.0600187265917603,
+ "rewards": {
+  "full_long": 0.00046816479400749064,
+  "gather_mshr_vb": 0.0,
+  "group_g1": 1.0,
+  "group_g2": 0.5,
+  "group_g3": 0.0,
+  "group_g4": 0.0,
+  "group_g5": 0.00046816479400749064,
+  "handin_built": 1.0,
+  "long": 0.0,
+  "long_programs": 60.0,
+  "long_strict_pass": 0.0,
+  "mac_iter": 1.0,
+  "programs": 88.0,
+  "reward": 0.0600187265917603,
+  "skip_store_fwd": 0.5,
+  "upd_wbb_prefetch": 0.0
+ },
+ "session_end": "AgentTimeoutError",
+ "started_at": "2026-12-20T11:20:20.822155Z",
+ "agent_minutes": 180.1,
+ "scoring": "verifier of the session"
+}

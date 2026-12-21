@@ -1,0 +1,135 @@
+{
+ "id": "da03aa70-9e6e-4e96-9313-241c84611042",
+ "task_name": "public/dual-stream-sparse-device",
+ "trial_name": "sparse-matvec-gather-rtl-probe-v__FKK9L8A",
+ "trial_uri": "file:///runs/run/astra63x-set2/astra63x-set2/sparse-matvec-gather-rtl-probe-v__FKK9L8A",
+ "task_id": {
+  "path": "/runs/pkg/tasks/sparse-matvec-gather-rtl-probe-vp"
+ },
+ "source": null,
+ "task_checksum": "9a7cf028b28a64684dabe9787f9eb8ab8c20d509d8a7250adf3124b0c0c4816e",
+ "config": {
+  "task": {
+   "path": "/runs/pkg/tasks/sparse-matvec-gather-rtl-probe-vp",
+   "git_url": null,
+   "git_commit_id": null,
+   "name": null,
+   "ref": null,
+   "overwrite": false,
+   "download_dir": null,
+   "source": null
+  },
+  "trial_name": "sparse-matvec-gather-rtl-probe-v__FKK9L8A",
+  "trials_dir": "/runs/run/astra63x-set2/astra63x-set2",
+  "install_only": false,
+  "timeout_multiplier": 1.0,
+  "agent_timeout_multiplier": null,
+  "verifier_timeout_multiplier": null,
+  "agent_setup_timeout_multiplier": 5.0,
+  "environment_build_timeout_multiplier": null,
+  "agent": {
+   "name": "codex",
+   "import_path": null,
+   "model_name": "gpt-6.3-astra",
+   "n_concurrent": null,
+   "concurrency_group": null,
+   "skills": [],
+   "override_timeout_sec": null,
+   "override_setup_timeout_sec": null,
+   "max_timeout_sec": null,
+   "resume_trajectory": false,
+   "load_trajectory": null,
+   "extra_allowed_hosts": [],
+   "kwargs": {
+    "version": "0.171.0",
+    "reasoning_effort": "xhigh",
+    "web_search": "disabled"
+   },
+   "mcp_servers": []
+  },
+  "environment": {
+   "type": "docker",
+   "import_path": null,
+   "force_build": false,
+   "delete": true,
+   "cpu_enforcement_policy": "auto",
+   "memory_enforcement_policy": "auto",
+   "override_cpus": null,
+   "override_memory_mb": null,
+   "override_storage_mb": null,
+   "override_gpus": null,
+   "override_tpu": null,
+   "mounts": null,
+   "extra_docker_compose": [],
+   "kwargs": {},
+   "extra_allowed_hosts": []
+  },
+  "verifier": {
+   "override_timeout_sec": null,
+   "max_timeout_sec": null,
+   "disable": false,
+   "rollout_kind": "genuine"
+  },
+  "artifacts": [],
+  "extra_instruction_paths": [],
+  "job_id": "9500054f-7c90-45e6-8cc4-2f7aef1bbb39",
+  "usage_context": {},
+  "source_trial": null
+ },
+ "agent_info": {
+  "name": "codex",
+  "version": "0.171.0",
+  "model_info": {
+   "name": "gpt-6.3-astra",
+   "provider": "openai"
+  }
+ },
+ "agent_result": {
+  "n_input_tokens": 19357147,
+  "n_cache_tokens": 19190072,
+  "n_output_tokens": 85831,
+  "rollout_details": null,
+  "metadata": null
+ },
+ "verifier_result": {
+  "rewards": {
+   "full_long": 0.0,
+   "gather_mshr_vb": 0.0,
+   "group_g1": 0.875,
+   "group_g2": 0.25,
+   "group_g3": 0.0,
+   "group_g4": 0.0,
+   "group_g5": 0.0,
+   "handin_built": 1.0,
+   "long": 0.0,
+   "long_programs": 60.0,
+   "long_strict_pass": 0.0,
+   "mac_iter": 0.875,
+   "programs": 88.0,
+   "reward": 0.045000000000000005,
+   "skip_store_fwd": 0.25,
+   "upd_wbb_prefetch": 0.0
+  }
+ },
+ "verifier_environment_mode": "separate",
+ "exception_info": null,
+ "started_at": "2026-12-19T19:21:27.403712Z",
+ "finished_at": "2026-12-19T20:01:05.049633Z",
+ "environment_setup": {
+  "started_at": "2026-12-19T19:21:27.561097Z",
+  "finished_at": "2026-12-19T19:21:41.886696Z"
+ },
+ "agent_setup": {
+  "started_at": "2026-12-19T19:21:41.886732Z",
+  "finished_at": "2026-12-19T19:22:43.838526Z"
+ },
+ "agent_execution": {
+  "started_at": "2026-12-19T19:22:43.962960Z",
+  "finished_at": "2026-12-19T20:00:17.529387Z"
+ },
+ "verifier": {
+  "started_at": "2026-12-19T20:00:37.951009Z",
+  "finished_at": "2026-12-19T20:01:05.049616Z"
+ },
+ "step_results": null
+}
